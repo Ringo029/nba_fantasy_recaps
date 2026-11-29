@@ -5,46 +5,46 @@ Dates: 2026-11-23 to 2026-11-29 (America/New_York).
 
 ## Awards
 
-- Team of the period: El Mostroso with 625 pts
+- Team of the period: DX✌🏾two words SUC-K IT!! and El Mostroso tied with 627 pts
 - MVP: Jaden McDaniels (Las Villas ENDGAME) with 103 pts
-- Widest margin: El Mostroso (625) def. Minneapolis Lakers 🏆 (329) — margin 296 pts
+- Widest margin: El Mostroso (627) def. Minneapolis Lakers 🏆 (329) — margin 298 pts
 - Closest matchup: Los Suns de PFKNR (597) def. La Escuelita (562) — margin 35 pts
 
 ## Weekly highlights
 
 - Highest-scoring loss: La Escuelita with 562 pts
 - Lowest-scoring win: Morrisville Fundamental with 510 pts
-- League average: 498.6 pts
+- League average: 500.9 pts
 
 ## Results
 
-- El Mostroso (625) def. Minneapolis Lakers 🏆 (329) — margin 296 pts.
-- La Guillotina Saiyans ⚡️ (579) def. Morovis  El Frio 🏆 (346) — margin 233 pts.
-- Las Villas ENDGAME (520) def. Barrio Cerrillos 🏆 (371) — margin 149 pts.
-- DX✌🏾two words SUC-K IT!! (622) def. Ringo's Cool Team (475) — margin 147 pts.
+- El Mostroso (627) def. Minneapolis Lakers 🏆 (329) — margin 298 pts.
+- La Guillotina Saiyans ⚡️ (594) def. Morovis  El Frio 🏆 (349) — margin 245 pts.
+- DX✌🏾two words SUC-K IT!! (627) def. Ringo's Cool Team (475) — margin 152 pts.
+- Las Villas ENDGAME (523) def. Barrio Cerrillos 🏆 (375) — margin 148 pts.
 - El TumbaCuello 🏆🏆 (576) def. Bench warming brick layers unit (436) — margin 140 pts.
 - Morrisville Fundamental (510) def. BBQ CHICKEN MADNESS (433) — margin 77 pts.
 - Los Suns de PFKNR (597) def. La Escuelita (562) — margin 35 pts.
-- Highest team score: El Mostroso with 625 pts.
+- Highest team score: DX✌🏾two words SUC-K IT!! and El Mostroso tied with 627 pts.
 - Closest matchup: Los Suns de PFKNR (597) def. La Escuelita (562) — margin 35 pts.
-- Biggest win: El Mostroso (625) def. Minneapolis Lakers 🏆 (329) — margin 296 pts.
+- Biggest win: El Mostroso (627) def. Minneapolis Lakers 🏆 (329) — margin 298 pts.
 
 ## Weekly scoring
 
-- El Mostroso: 625.0 (W) vs Minneapolis Lakers 🏆 329.0
-- DX✌🏾two words SUC-K IT!!: 622.0 (W) vs Ringo's Cool Team 475.0
+- DX✌🏾two words SUC-K IT!!: 627.0 (W) vs Ringo's Cool Team 475.0
+- El Mostroso: 627.0 (W) vs Minneapolis Lakers 🏆 329.0
 - Los Suns de PFKNR: 597.0 (W) vs La Escuelita 562.0
-- La Guillotina Saiyans ⚡️: 579.0 (W) vs Morovis  El Frio 🏆 346.0
+- La Guillotina Saiyans ⚡️: 594.0 (W) vs Morovis  El Frio 🏆 349.0
 - El TumbaCuello 🏆🏆: 576.0 (W) vs Bench warming brick layers unit 436.0
 - La Escuelita: 562.0 (L) vs Los Suns de PFKNR 597.0
-- Las Villas ENDGAME: 520.0 (W) vs Barrio Cerrillos 🏆 371.0
+- Las Villas ENDGAME: 523.0 (W) vs Barrio Cerrillos 🏆 375.0
 - Morrisville Fundamental: 510.0 (W) vs BBQ CHICKEN MADNESS 433.0
-- Ringo's Cool Team: 475.0 (L) vs DX✌🏾two words SUC-K IT!! 622.0
+- Ringo's Cool Team: 475.0 (L) vs DX✌🏾two words SUC-K IT!! 627.0
 - Bench warming brick layers unit: 436.0 (L) vs El TumbaCuello 🏆🏆 576.0
 - BBQ CHICKEN MADNESS: 433.0 (L) vs Morrisville Fundamental 510.0
-- Barrio Cerrillos 🏆: 371.0 (L) vs Las Villas ENDGAME 520.0
-- Morovis  El Frio 🏆: 346.0 (L) vs La Guillotina Saiyans ⚡️ 579.0
-- Minneapolis Lakers 🏆: 329.0 (L) vs El Mostroso 625.0
+- Barrio Cerrillos 🏆: 375.0 (L) vs Las Villas ENDGAME 523.0
+- Morovis  El Frio 🏆: 349.0 (L) vs La Guillotina Saiyans ⚡️ 594.0
+- Minneapolis Lakers 🏆: 329.0 (L) vs El Mostroso 627.0
 
 ## Top performances
 
@@ -56,11 +56,11 @@ Dates: 2026-11-23 to 2026-11-29 (America/New_York).
 
 ## Matchups
 
-- Barrio Cerrillos 🏆 371.0 , Las Villas ENDGAME 520.0
+- Barrio Cerrillos 🏆 375.0 , Las Villas ENDGAME 523.0
 - Los Suns de PFKNR 597.0 , La Escuelita 562.0
-- Ringo's Cool Team 475.0 , DX✌🏾two words SUC-K IT!! 622.0
-- Minneapolis Lakers 🏆 329.0 , El Mostroso 625.0
-- La Guillotina Saiyans ⚡️ 579.0 , Morovis  El Frio 🏆 346.0
+- Ringo's Cool Team 475.0 , DX✌🏾two words SUC-K IT!! 627.0
+- Minneapolis Lakers 🏆 329.0 , El Mostroso 627.0
+- La Guillotina Saiyans ⚡️ 594.0 , Morovis  El Frio 🏆 349.0
 - BBQ CHICKEN MADNESS 433.0 , Morrisville Fundamental 510.0
 - Bench warming brick layers unit 436.0 , El TumbaCuello 🏆🏆 576.0
 
