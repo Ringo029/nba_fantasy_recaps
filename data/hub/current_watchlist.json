@@ -1,6 +1,6 @@
 {
   "label": "Current ESPN watchlist. Averages and injury attributes were observed at the capture time. This is not a schedule-based waiver ranking.",
-  "observed_at": "2026-11-29T12:38:06Z",
+  "observed_at": "2026-11-29T17:58:02Z",
   "historical_reconstruction": false,
   "avg_basis": "espn_season_total_applied_average_at_capture",
   "avg_basis_note": "avg_fantasy_points is ESPN appliedAverage on the season-total split (stat id prefix 00), rounded to 2 decimals by the installed client, at observed_at. On the payloads checked for this client, appliedAverage equals appliedTotal divided by GP on that same split. GP is games that player has played, not team games and not fantasy matchup periods. games_played is that GP when the split includes it. The value is not points scored in the current matchup period.",
@@ -447,6 +447,19 @@
       "ownership_percent": null
     },
     {
+      "espn_player_id": 4683766,
+      "player_name": "Isaiah Collier",
+      "pro_team": "UTA",
+      "avg_fantasy_points": 8.06,
+      "games_played": 16.0,
+      "avg_basis": "espn_season_total_applied_average_at_capture",
+      "injury_status": "ACTIVE",
+      "injured": false,
+      "acquisition_status": "free_agent",
+      "ownership_status": "unavailable",
+      "ownership_percent": null
+    },
+    {
       "espn_player_id": 4683692,
       "player_name": "Cason Wallace",
       "pro_team": "OKC",
@@ -455,19 +468,6 @@
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "OUT",
       "injured": true,
-      "acquisition_status": "free_agent",
-      "ownership_status": "unavailable",
-      "ownership_percent": null
-    },
-    {
-      "espn_player_id": 6478,
-      "player_name": "Nikola Vucevic",
-      "pro_team": "ORL",
-      "avg_fantasy_points": 7.2,
-      "games_played": 15.0,
-      "avg_basis": "espn_season_total_applied_average_at_capture",
-      "injury_status": "ACTIVE",
-      "injured": false,
       "acquisition_status": "free_agent",
       "ownership_status": "unavailable",
       "ownership_percent": null
