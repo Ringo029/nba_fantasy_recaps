@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "preview": false,
-  "featured_article_id": "atl-2026-27-w5-tres-matchups",
+  "featured_article_id": null,
   "authors": [
     {
       "author_id": "bbq-chicken-captain",
@@ -182,8 +182,8 @@
       "language": "es",
       "status": "published",
       "published_at": "2026-11-21T22:34:52Z",
-      "updated_at": "2026-11-21T22:34:52Z",
-      "featured": true,
+      "updated_at": "2026-11-29T19:01:32Z",
+      "featured": false,
       "score_as_of": "2026-11-20",
       "score_citation": "Marcadores citados por el autor al 20 de noviembre de 2026. No son marcadores en vivo.",
       "team_context": {
