@@ -46,6 +46,34 @@ const weekFive = [
   },
 ];
 
+test("member analysis uses one general note", () => {
+  assert.equal(articles.ATTRIBUTION, "Member analysis");
+  assert.equal(
+    articles.MEMBER_NOTE,
+    "Opinions and quoted scores are the author's, and they may differ from the current league data."
+  );
+  const label = {
+    className: "around-attribution",
+    insertAdjacentElement(where, node) {
+      this.next = node;
+    },
+  };
+  const root = {
+    ownerDocument: { createElement() { return {}; } },
+    querySelector(selector) {
+      if (selector === ".around-note") return null;
+      if (selector === ".around-attribution") return label;
+      return null;
+    },
+  };
+  articles.ensureMemberNote(root);
+  assert.equal(label.next.className, "around-note");
+  assert.equal(label.next.textContent, articles.MEMBER_NOTE);
+  root.querySelector = (selector) => (selector === ".around-note" ? label.next : null);
+  articles.ensureMemberNote(root);
+  assert.equal(root.querySelector(".around-note"), label.next);
+});
+
 test("week lists stay on the assigned season and week", () => {
   assert.deepEqual(
     articles.articlesForWeek(weekFive, "2026-27", 5).map((row) => row.article_id),
