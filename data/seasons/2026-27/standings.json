@@ -82,26 +82,26 @@
       "power_movement": "Down 6"
     },
     {
-      "team_id": 23,
-      "team_name": "Los Suns de PFKNR",
-      "wins": 2,
-      "losses": 3,
-      "ties": 0,
-      "rank": 8,
-      "playoff_seed": 8,
-      "power_rank": 4,
-      "power_movement": "Down 1"
-    },
-    {
       "team_id": 16,
       "team_name": "El TumbaCuello \ud83c\udfc6\ud83c\udfc6",
       "wins": 2,
       "losses": 3,
       "ties": 0,
       "rank": 8,
-      "playoff_seed": 9,
+      "playoff_seed": 8,
       "power_rank": 5,
       "power_movement": "Up 2"
+    },
+    {
+      "team_id": 23,
+      "team_name": "Los Suns de PFKNR",
+      "wins": 2,
+      "losses": 3,
+      "ties": 0,
+      "rank": 8,
+      "playoff_seed": 9,
+      "power_rank": 4,
+      "power_movement": "Down 1"
     },
     {
       "team_id": 26,
