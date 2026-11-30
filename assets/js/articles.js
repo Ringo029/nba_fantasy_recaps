@@ -13,6 +13,7 @@
   }
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   const ATTRIBUTION = "Member analysis";
+  const MEMBER_NOTE = "Opinions and quoted scores are the author's, and they may differ from the current league data.";
   const state = { articles: null, home: "./", doc: null, pending: null };
 
   function publicationLabel(iso) {
@@ -309,6 +310,17 @@
     return card;
   }
 
+  function ensureMemberNote(root) {
+    if (!root || typeof root.querySelector !== "function" || root.querySelector(".around-note")) return;
+    const label = root.querySelector(".around-attribution");
+    const doc = root.ownerDocument;
+    if (!label || typeof label.insertAdjacentElement !== "function" || !doc || typeof doc.createElement !== "function") return;
+    const note = doc.createElement("p");
+    note.className = "around-note";
+    note.textContent = MEMBER_NOTE;
+    label.insertAdjacentElement("afterend", note);
+  }
+
   function renderFeatured(doc, articles, home) {
     const section = doc.getElementById("around-featured");
     if (!section) return;
@@ -337,6 +349,7 @@
     }
     clear(list);
     rows.forEach((article) => list.appendChild(renderCard(doc, article, home)));
+    ensureMemberNote(section);
     section.hidden = false;
   }
 
@@ -353,6 +366,7 @@
     }
     if (empty) empty.hidden = true;
     rows.forEach((article) => list.appendChild(renderCard(doc, article, home)));
+    ensureMemberNote(typeof list.closest === "function" ? list.closest("section") : null);
   }
 
   function ensureRecapSection(doc, parsed) {
@@ -399,6 +413,7 @@
     }
     clear(list);
     rows.forEach((article) => list.appendChild(renderCard(doc, article, home)));
+    ensureMemberNote(section);
     section.hidden = false;
   }
 
@@ -468,6 +483,8 @@
 
   return {
     ATTRIBUTION,
+    MEMBER_NOTE,
+    ensureMemberNote,
     publicationLabel,
     articleDateLabel,
     contextLabel,
