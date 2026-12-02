@@ -9,7 +9,7 @@
     "closest_matchup": "Los Suns de PFKNR (761) def. La Escuelita (695) \u2014 margin 66 pts",
     "highest_scoring_loss": "La Escuelita with 695 pts",
     "lowest_scoring_win": "Morrisville Fundamental with 634 pts",
-    "weekly_average_line": "League average: 624.6 pts",
+    "weekly_average_line": "League average: 624.8 pts",
     "highest_scoring_loss_teams": [
       {
         "team_id": 18,
@@ -27,7 +27,7 @@
     "storylines": [
       "La Guillotina Saiyans \u26a1\ufe0f (762) def. Morovis  El Frio \ud83c\udfc6 (424) \u2014 margin 338 pts.",
       "El Mostroso (772) def. Minneapolis Lakers \ud83c\udfc6 (486) \u2014 margin 286 pts.",
-      "Las Villas ENDGAME (668) def. Barrio Cerrillos \ud83c\udfc6 (506) \u2014 margin 162 pts.",
+      "Las Villas ENDGAME (668) def. Barrio Cerrillos \ud83c\udfc6 (508) \u2014 margin 160 pts.",
       "Morrisville Fundamental (634) def. BBQ CHICKEN MADNESS (492) \u2014 margin 142 pts.",
       "DX\u270c\ud83c\udffetwo words SUC-K IT!! (732) def. Ringo's Cool Team (613) \u2014 margin 119 pts.",
       "El TumbaCuello \ud83c\udfc6\ud83c\udfc6 (659) def. Bench warming brick layers unit (541) \u2014 margin 118 pts.",
@@ -86,10 +86,10 @@
         "team_id": 6,
         "team_name": "Las Villas ENDGAME",
         "points": 668.0,
-        "opponent_points": 506.0,
+        "opponent_points": 508.0,
         "opponent_name": "Barrio Cerrillos \ud83c\udfc6",
         "result": "W",
-        "margin": 162.0
+        "margin": 160.0
       },
       {
         "team_id": 16,
@@ -130,11 +130,11 @@
       {
         "team_id": 5,
         "team_name": "Barrio Cerrillos \ud83c\udfc6",
-        "points": 506.0,
+        "points": 508.0,
         "opponent_points": 668.0,
         "opponent_name": "Las Villas ENDGAME",
         "result": "L",
-        "margin": 162.0
+        "margin": 160.0
       },
       {
         "team_id": 20,
