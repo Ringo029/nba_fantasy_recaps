@@ -1,6 +1,6 @@
 {
   "label": "Current ESPN watchlist. Averages and injury attributes were observed at the capture time. This is not a schedule-based waiver ranking.",
-  "observed_at": "2026-12-04T15:23:26Z",
+  "observed_at": "2026-12-04T22:35:48Z",
   "historical_reconstruction": false,
   "avg_basis": "espn_season_total_applied_average_at_capture",
   "avg_basis_note": "avg_fantasy_points is ESPN appliedAverage on the season-total split (stat id prefix 00), rounded to 2 decimals by the installed client, at observed_at. On the payloads checked for this client, appliedAverage equals appliedTotal divided by GP on that same split. GP is games that player has played, not team games and not fantasy matchup periods. games_played is that GP when the split includes it. The value is not points scored in the current matchup period.",
@@ -63,8 +63,8 @@
       "avg_fantasy_points": 11.48,
       "games_played": 21.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
-      "injury_status": "DAY_TO_DAY",
-      "injured": false,
+      "injury_status": "OUT",
+      "injured": true,
       "acquisition_status": "free_agent",
       "ownership_status": "unavailable",
       "ownership_percent": null
@@ -135,11 +135,11 @@
       "ownership_percent": null
     },
     {
-      "espn_player_id": 4278594,
-      "player_name": "Naji Marshall",
-      "pro_team": "DAL",
-      "avg_fantasy_points": 10.78,
-      "games_played": 18.0,
+      "espn_player_id": 5107173,
+      "player_name": "Danny Wolf",
+      "pro_team": "BKN",
+      "avg_fantasy_points": 10.75,
+      "games_played": 16.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
       "injured": false,
@@ -148,11 +148,11 @@
       "ownership_percent": null
     },
     {
-      "espn_player_id": 5107173,
-      "player_name": "Danny Wolf",
-      "pro_team": "BKN",
-      "avg_fantasy_points": 10.75,
-      "games_played": 16.0,
+      "espn_player_id": 3133626,
+      "player_name": "Kenrich Williams",
+      "pro_team": "OKC",
+      "avg_fantasy_points": 10.73,
+      "games_played": 22.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
       "injured": false,
