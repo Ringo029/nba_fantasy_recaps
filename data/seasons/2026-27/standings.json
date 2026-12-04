@@ -45,8 +45,8 @@
       "ties": 0,
       "rank": 3,
       "playoff_seed": 4,
-      "power_rank": 7,
-      "power_movement": "Down 2"
+      "power_rank": 8,
+      "power_movement": "Down 3"
     },
     {
       "team_id": 23,
@@ -60,26 +60,26 @@
       "power_movement": "Down 1"
     },
     {
-      "team_id": 16,
-      "team_name": "El TumbaCuello \ud83c\udfc6\ud83c\udfc6",
-      "wins": 3,
-      "losses": 3,
-      "ties": 0,
-      "rank": 5,
-      "playoff_seed": 6,
-      "power_rank": 8,
-      "power_movement": "Down 1"
-    },
-    {
       "team_id": 26,
       "team_name": "Morrisville Fundamental",
       "wins": 3,
       "losses": 3,
       "ties": 0,
       "rank": 5,
-      "playoff_seed": 7,
+      "playoff_seed": 6,
       "power_rank": 4,
       "power_movement": "Up 2"
+    },
+    {
+      "team_id": 16,
+      "team_name": "El TumbaCuello \ud83c\udfc6\ud83c\udfc6",
+      "wins": 3,
+      "losses": 3,
+      "ties": 0,
+      "rank": 5,
+      "playoff_seed": 7,
+      "power_rank": 7,
+      "power_movement": "Unchanged"
     },
     {
       "team_id": 4,
@@ -89,8 +89,8 @@
       "ties": 0,
       "rank": 5,
       "playoff_seed": 8,
-      "power_rank": 13,
-      "power_movement": "Unchanged"
+      "power_rank": 12,
+      "power_movement": "Up 1"
     },
     {
       "team_id": 20,
@@ -111,8 +111,8 @@
       "ties": 0,
       "rank": 5,
       "playoff_seed": 10,
-      "power_rank": 12,
-      "power_movement": "Down 1"
+      "power_rank": 13,
+      "power_movement": "Down 2"
     },
     {
       "team_id": 18,
