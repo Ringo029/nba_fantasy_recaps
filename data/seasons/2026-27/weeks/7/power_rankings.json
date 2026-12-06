@@ -17,16 +17,16 @@
       "power_movement": "Down 1"
     },
     {
-      "team_id": 23,
-      "team_name": "Los Suns de PFKNR",
-      "power_rank": 3,
-      "power_movement": "Up 1"
-    },
-    {
       "team_id": 9,
       "team_name": "La Guillotina Saiyans \u26a1\ufe0f",
+      "power_rank": 3,
+      "power_movement": "Unchanged"
+    },
+    {
+      "team_id": 23,
+      "team_name": "Los Suns de PFKNR",
       "power_rank": 4,
-      "power_movement": "Down 1"
+      "power_movement": "Unchanged"
     },
     {
       "team_id": 26,
@@ -53,16 +53,16 @@
       "power_movement": "Down 3"
     },
     {
-      "team_id": 18,
-      "team_name": "La Escuelita",
-      "power_rank": 9,
-      "power_movement": "Down 1"
-    },
-    {
       "team_id": 25,
       "team_name": "Ringo's Cool Team",
+      "power_rank": 9,
+      "power_movement": "Unchanged"
+    },
+    {
+      "team_id": 18,
+      "team_name": "La Escuelita",
       "power_rank": 10,
-      "power_movement": "Down 1"
+      "power_movement": "Down 2"
     },
     {
       "team_id": 20,
