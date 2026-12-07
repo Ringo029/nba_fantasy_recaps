@@ -5,64 +5,64 @@ Dates: 2026-11-30 to 2026-12-06 (America/New_York).
 
 ## Awards
 
-- Team of the period: El Mostroso with 571 pts
-- MVP: Cooper Flagg (El Mostroso) with 95 pts
-- Widest margin: Bench warming brick layers unit (498) def. Morovis  El Frio 🏆 (248) — margin 250 pts
-- Closest matchup: La Guillotina Saiyans ⚡️ (500) def. DX✌🏾two words SUC-K IT!! (460) — margin 40 pts
+- Team of the period: El Mostroso with 628 pts
+- MVP: Alperen Sengun (El TumbaCuello 🏆🏆) with 100 pts
+- Widest margin: Bench warming brick layers unit (564) def. Morovis  El Frio 🏆 (268) — margin 296 pts
+- Closest matchup: El TumbaCuello 🏆🏆 (589) def. Morrisville Fundamental (582) — margin 7 pts
 
 ## Weekly highlights
 
-- Highest-scoring loss: El TumbaCuello 🏆🏆 with 505 pts
-- Lowest-scoring win: La Escuelita with 469 pts
-- League average: 445.6 pts
+- Highest-scoring loss: Morrisville Fundamental with 582 pts
+- Lowest-scoring win: Ringo's Cool Team with 518 pts
+- League average: 494.9 pts
 
 ## Results
 
-- Bench warming brick layers unit (498) def. Morovis  El Frio 🏆 (248) — margin 250 pts.
-- El Mostroso (571) def. BBQ CHICKEN MADNESS (355) — margin 216 pts.
-- Los Suns de PFKNR (506) def. Barrio Cerrillos 🏆 (295) — margin 211 pts.
-- La Escuelita (469) def. Minneapolis Lakers 🏆 (377) — margin 92 pts.
-- Ringo's Cool Team (477) def. Las Villas ENDGAME (431) — margin 46 pts.
-- Morrisville Fundamental (547) def. El TumbaCuello 🏆🏆 (505) — margin 42 pts.
-- La Guillotina Saiyans ⚡️ (500) def. DX✌🏾two words SUC-K IT!! (460) — margin 40 pts.
-- Highest team score: El Mostroso with 571 pts.
-- Closest matchup: La Guillotina Saiyans ⚡️ (500) def. DX✌🏾two words SUC-K IT!! (460) — margin 40 pts.
-- Biggest win: Bench warming brick layers unit (498) def. Morovis  El Frio 🏆 (248) — margin 250 pts.
+- Bench warming brick layers unit (564) def. Morovis  El Frio 🏆 (268) — margin 296 pts.
+- El Mostroso (628) def. BBQ CHICKEN MADNESS (363) — margin 265 pts.
+- Los Suns de PFKNR (544) def. Barrio Cerrillos 🏆 (348) — margin 196 pts.
+- La Escuelita (524) def. Minneapolis Lakers 🏆 (451) — margin 73 pts.
+- La Guillotina Saiyans ⚡️ (563) def. DX✌🏾two words SUC-K IT!! (513) — margin 50 pts.
+- Ringo's Cool Team (518) def. Las Villas ENDGAME (474) — margin 44 pts.
+- El TumbaCuello 🏆🏆 (589) def. Morrisville Fundamental (582) — margin 7 pts.
+- Highest team score: El Mostroso with 628 pts.
+- Closest matchup: El TumbaCuello 🏆🏆 (589) def. Morrisville Fundamental (582) — margin 7 pts.
+- Biggest win: Bench warming brick layers unit (564) def. Morovis  El Frio 🏆 (268) — margin 296 pts.
 
 ## Weekly scoring
 
-- El Mostroso: 571.0 (W) vs BBQ CHICKEN MADNESS 355.0
-- Morrisville Fundamental: 547.0 (W) vs El TumbaCuello 🏆🏆 505.0
-- Los Suns de PFKNR: 506.0 (W) vs Barrio Cerrillos 🏆 295.0
-- El TumbaCuello 🏆🏆: 505.0 (L) vs Morrisville Fundamental 547.0
-- La Guillotina Saiyans ⚡️: 500.0 (W) vs DX✌🏾two words SUC-K IT!! 460.0
-- Bench warming brick layers unit: 498.0 (W) vs Morovis  El Frio 🏆 248.0
-- Ringo's Cool Team: 477.0 (W) vs Las Villas ENDGAME 431.0
-- La Escuelita: 469.0 (W) vs Minneapolis Lakers 🏆 377.0
-- DX✌🏾two words SUC-K IT!!: 460.0 (L) vs La Guillotina Saiyans ⚡️ 500.0
-- Las Villas ENDGAME: 431.0 (L) vs Ringo's Cool Team 477.0
-- Minneapolis Lakers 🏆: 377.0 (L) vs La Escuelita 469.0
-- BBQ CHICKEN MADNESS: 355.0 (L) vs El Mostroso 571.0
-- Barrio Cerrillos 🏆: 295.0 (L) vs Los Suns de PFKNR 506.0
-- Morovis  El Frio 🏆: 248.0 (L) vs Bench warming brick layers unit 498.0
+- El Mostroso: 628.0 (W) vs BBQ CHICKEN MADNESS 363.0
+- El TumbaCuello 🏆🏆: 589.0 (W) vs Morrisville Fundamental 582.0
+- Morrisville Fundamental: 582.0 (L) vs El TumbaCuello 🏆🏆 589.0
+- Bench warming brick layers unit: 564.0 (W) vs Morovis  El Frio 🏆 268.0
+- La Guillotina Saiyans ⚡️: 563.0 (W) vs DX✌🏾two words SUC-K IT!! 513.0
+- Los Suns de PFKNR: 544.0 (W) vs Barrio Cerrillos 🏆 348.0
+- La Escuelita: 524.0 (W) vs Minneapolis Lakers 🏆 451.0
+- Ringo's Cool Team: 518.0 (W) vs Las Villas ENDGAME 474.0
+- DX✌🏾two words SUC-K IT!!: 513.0 (L) vs La Guillotina Saiyans ⚡️ 563.0
+- Las Villas ENDGAME: 474.0 (L) vs Ringo's Cool Team 518.0
+- Minneapolis Lakers 🏆: 451.0 (L) vs La Escuelita 524.0
+- BBQ CHICKEN MADNESS: 363.0 (L) vs El Mostroso 628.0
+- Barrio Cerrillos 🏆: 348.0 (L) vs Los Suns de PFKNR 544.0
+- Morovis  El Frio 🏆: 268.0 (L) vs Bench warming brick layers unit 564.0
 
 ## Top performances
 
+- Alperen Sengun (El TumbaCuello 🏆🏆): 100.0
 - Cooper Flagg (El Mostroso): 95.0
+- Anthony Davis (Minneapolis Lakers 🏆): 84.0
 - Jalen Johnson (Los Suns de PFKNR): 84.0
-- Victor Wembanyama (Minneapolis Lakers 🏆): 82.0
-- Deni Avdija (DX✌🏾two words SUC-K IT!!): 81.0
-- Nikola Jokic (Morrisville Fundamental): 73.0
+- Kel'el Ware (El Mostroso): 83.0
 
 ## Matchups
 
-- Los Suns de PFKNR 506.0 , Barrio Cerrillos 🏆 295.0
-- Las Villas ENDGAME 431.0 , Ringo's Cool Team 477.0
-- La Escuelita 469.0 , Minneapolis Lakers 🏆 377.0
-- DX✌🏾two words SUC-K IT!! 460.0 , La Guillotina Saiyans ⚡️ 500.0
-- El Mostroso 571.0 , BBQ CHICKEN MADNESS 355.0
-- Morovis  El Frio 🏆 248.0 , Bench warming brick layers unit 498.0
-- Morrisville Fundamental 547.0 , El TumbaCuello 🏆🏆 505.0
+- Los Suns de PFKNR 544.0 , Barrio Cerrillos 🏆 348.0
+- Las Villas ENDGAME 474.0 , Ringo's Cool Team 518.0
+- La Escuelita 524.0 , Minneapolis Lakers 🏆 451.0
+- DX✌🏾two words SUC-K IT!! 513.0 , La Guillotina Saiyans ⚡️ 563.0
+- El Mostroso 628.0 , BBQ CHICKEN MADNESS 363.0
+- Morovis  El Frio 🏆 268.0 , Bench warming brick layers unit 564.0
+- Morrisville Fundamental 582.0 , El TumbaCuello 🏆🏆 589.0
 
 ## Power rankings
 
@@ -76,8 +76,8 @@ Dates: 2026-11-30 to 2026-12-06 (America/New_York).
 - 8. Las Villas ENDGAME (Down 3)
 - 9. Ringo's Cool Team (Unchanged)
 - 10. La Escuelita (Down 2)
-- 11. BBQ CHICKEN MADNESS (Up 1)
-- 12. Minneapolis Lakers 🏆 (Up 1)
+- 11. Minneapolis Lakers 🏆 (Up 2)
+- 12. BBQ CHICKEN MADNESS (Unchanged)
 - 13. Barrio Cerrillos 🏆 (Down 2)
 - 14. Morovis  El Frio 🏆 (Unchanged)
 
