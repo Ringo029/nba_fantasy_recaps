@@ -23,16 +23,16 @@
       "power_movement": "Unchanged"
     },
     {
-      "team_id": 23,
-      "team_name": "Los Suns de PFKNR",
-      "power_rank": 4,
-      "power_movement": "Unchanged"
-    },
-    {
       "team_id": 26,
       "team_name": "Morrisville Fundamental",
+      "power_rank": 4,
+      "power_movement": "Up 2"
+    },
+    {
+      "team_id": 23,
+      "team_name": "Los Suns de PFKNR",
       "power_rank": 5,
-      "power_movement": "Up 1"
+      "power_movement": "Down 1"
     },
     {
       "team_id": 16,
