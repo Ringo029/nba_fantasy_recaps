@@ -2,7 +2,7 @@
   "schema_version": 1,
   "season_id": "2026-27",
   "period_id": 7,
-  "status": "provisional",
+  "status": "final",
   "period_start": "2026-11-30",
   "period_end": "2026-12-06",
   "matchups": [
@@ -11,98 +11,98 @@
       "away_team_id": 5,
       "home_team_name": "Los Suns de PFKNR",
       "away_team_name": "Barrio Cerrillos \ud83c\udfc6",
-      "home_score": 544.0,
-      "away_score": 362.0,
+      "home_score": 561.0,
+      "away_score": 402.0,
       "home_games_remaining": null,
       "away_games_remaining": null,
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 1 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     },
     {
       "home_team_id": 6,
       "away_team_id": 25,
       "home_team_name": "Las Villas ENDGAME",
       "away_team_name": "Ringo's Cool Team",
-      "home_score": 485.0,
-      "away_score": 521.0,
+      "home_score": 554.0,
+      "away_score": 580.0,
       "home_games_remaining": null,
       "away_games_remaining": null,
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 1 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     },
     {
       "home_team_id": 18,
       "away_team_id": 4,
       "home_team_name": "La Escuelita",
       "away_team_name": "Minneapolis Lakers \ud83c\udfc6",
-      "home_score": 535.0,
-      "away_score": 461.0,
+      "home_score": 595.0,
+      "away_score": 537.0,
       "home_games_remaining": null,
       "away_games_remaining": null,
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 1 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     },
     {
       "home_team_id": 22,
       "away_team_id": 9,
       "home_team_name": "DX\u270c\ud83c\udffetwo words SUC-K IT!!",
       "away_team_name": "La Guillotina Saiyans \u26a1\ufe0f",
-      "home_score": 516.0,
-      "away_score": 571.0,
+      "home_score": 589.0,
+      "away_score": 619.0,
       "home_games_remaining": null,
       "away_games_remaining": null,
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 1 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     },
     {
       "home_team_id": 17,
       "away_team_id": 20,
       "home_team_name": "El Mostroso",
       "away_team_name": "BBQ CHICKEN MADNESS",
-      "home_score": 633.0,
-      "away_score": 378.0,
+      "home_score": 653.0,
+      "away_score": 402.0,
       "home_games_remaining": null,
       "away_games_remaining": null,
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 1 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     },
     {
       "home_team_id": 3,
       "away_team_id": 24,
       "home_team_name": "Morovis  El Frio \ud83c\udfc6",
       "away_team_name": "Bench warming brick layers unit",
-      "home_score": 280.0,
-      "away_score": 568.0,
+      "home_score": 316.0,
+      "away_score": 594.0,
       "home_games_remaining": null,
       "away_games_remaining": null,
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 1 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     },
     {
       "home_team_id": 26,
       "away_team_id": 16,
       "home_team_name": "Morrisville Fundamental",
       "away_team_name": "El TumbaCuello \ud83c\udfc6\ud83c\udfc6",
-      "home_score": 597.0,
-      "away_score": 601.0,
+      "home_score": 682.0,
+      "away_score": 649.0,
       "home_games_remaining": null,
       "away_games_remaining": null,
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 1 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     }
   ]
 }
