@@ -38,26 +38,26 @@
       "power_movement": "Unchanged"
     },
     {
-      "team_id": 26,
-      "team_name": "Morrisville Fundamental",
-      "wins": 4,
-      "losses": 3,
-      "ties": 0,
-      "rank": 4,
-      "playoff_seed": 4,
-      "power_rank": 6,
-      "power_movement": "Down 2"
-    },
-    {
       "team_id": 23,
       "team_name": "Los Suns de PFKNR",
       "wins": 4,
       "losses": 3,
       "ties": 0,
       "rank": 4,
-      "playoff_seed": 5,
+      "playoff_seed": 4,
       "power_rank": 1,
       "power_movement": "Up 5"
+    },
+    {
+      "team_id": 26,
+      "team_name": "Morrisville Fundamental",
+      "wins": 4,
+      "losses": 3,
+      "ties": 0,
+      "rank": 4,
+      "playoff_seed": 5,
+      "power_rank": 6,
+      "power_movement": "Down 2"
     },
     {
       "team_id": 6,
@@ -115,26 +115,26 @@
       "power_movement": "Down 2"
     },
     {
-      "team_id": 5,
-      "team_name": "Barrio Cerrillos \ud83c\udfc6",
-      "wins": 3,
-      "losses": 4,
-      "ties": 0,
-      "rank": 7,
-      "playoff_seed": 11,
-      "power_rank": 11,
-      "power_movement": "Up 1"
-    },
-    {
       "team_id": 20,
       "team_name": "BBQ CHICKEN MADNESS",
       "wins": 3,
       "losses": 4,
       "ties": 0,
       "rank": 7,
-      "playoff_seed": 12,
+      "playoff_seed": 11,
       "power_rank": 10,
       "power_movement": "Up 3"
+    },
+    {
+      "team_id": 5,
+      "team_name": "Barrio Cerrillos \ud83c\udfc6",
+      "wins": 3,
+      "losses": 4,
+      "ties": 0,
+      "rank": 7,
+      "playoff_seed": 12,
+      "power_rank": 11,
+      "power_movement": "Up 1"
     },
     {
       "team_id": 24,
