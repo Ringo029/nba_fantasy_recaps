@@ -1,6 +1,6 @@
 {
   "label": "Current ESPN watchlist. Averages and injury attributes were observed at the capture time. This is not a schedule-based waiver ranking.",
-  "observed_at": "2026-12-09T05:55:10Z",
+  "observed_at": "2026-12-09T12:00:22Z",
   "historical_reconstruction": false,
   "avg_basis": "espn_season_total_applied_average_at_capture",
   "avg_basis_note": "avg_fantasy_points is ESPN appliedAverage on the season-total split (stat id prefix 00), rounded to 2 decimals by the installed client, at observed_at. On the payloads checked for this client, appliedAverage equals appliedTotal divided by GP on that same split. GP is games that player has played, not team games and not fantasy matchup periods. games_played is that GP when the split includes it. The value is not points scored in the current matchup period.",
@@ -17,19 +17,6 @@
     }
   },
   "players": [
-    {
-      "espn_player_id": 4278562,
-      "player_name": "Paul Reed",
-      "pro_team": "DET",
-      "avg_fantasy_points": 16.48,
-      "games_played": 21.0,
-      "avg_basis": "espn_season_total_applied_average_at_capture",
-      "injury_status": "DAY_TO_DAY",
-      "injured": false,
-      "acquisition_status": "free_agent",
-      "ownership_status": "unavailable",
-      "ownership_percent": null
-    },
     {
       "espn_player_id": 4277919,
       "player_name": "Mo Bamba",
@@ -96,11 +83,11 @@
       "ownership_percent": null
     },
     {
-      "espn_player_id": 2991139,
-      "player_name": "Kris Dunn",
-      "pro_team": "LAC",
-      "avg_fantasy_points": 12.05,
-      "games_played": 22.0,
+      "espn_player_id": 4277956,
+      "player_name": "Jordan Poole",
+      "pro_team": "NOP",
+      "avg_fantasy_points": 12.06,
+      "games_played": 18.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
       "injured": false,
@@ -109,11 +96,11 @@
       "ownership_percent": null
     },
     {
-      "espn_player_id": 4592492,
-      "player_name": "Bones Hyland",
-      "pro_team": "MIN",
-      "avg_fantasy_points": 11.71,
-      "games_played": 24.0,
+      "espn_player_id": 2991139,
+      "player_name": "Kris Dunn",
+      "pro_team": "LAC",
+      "avg_fantasy_points": 12.05,
+      "games_played": 22.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
       "injured": false,
@@ -135,11 +122,11 @@
       "ownership_percent": null
     },
     {
-      "espn_player_id": 4278355,
-      "player_name": "Obi Toppin",
-      "pro_team": "IND",
-      "avg_fantasy_points": 11.4,
-      "games_played": 20.0,
+      "espn_player_id": 4684272,
+      "player_name": "Ja'Kobe Walter",
+      "pro_team": "TOR",
+      "avg_fantasy_points": 11.0,
+      "games_played": 22.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
       "injured": false,
@@ -439,6 +426,19 @@
       "pro_team": "LAL",
       "avg_fantasy_points": 8.14,
       "games_played": 22.0,
+      "avg_basis": "espn_season_total_applied_average_at_capture",
+      "injury_status": "ACTIVE",
+      "injured": false,
+      "acquisition_status": "free_agent",
+      "ownership_status": "unavailable",
+      "ownership_percent": null
+    },
+    {
+      "espn_player_id": 2581018,
+      "player_name": "Kentavious Caldwell-Pope",
+      "pro_team": "PHL",
+      "avg_fantasy_points": 8.12,
+      "games_played": 24.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
       "injured": false,
