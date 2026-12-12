@@ -12,13 +12,13 @@
       "home_team_name": "Barrio Cerrillos \ud83c\udfc6",
       "away_team_name": "Ringo's Cool Team",
       "home_score": 214.0,
-      "away_score": 151.0,
+      "away_score": 158.0,
       "home_games_remaining": null,
       "away_games_remaining": null,
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 14 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "ESPN lists 13 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
     },
     {
       "home_team_id": 4,
@@ -26,27 +26,27 @@
       "home_team_name": "Minneapolis Lakers \ud83c\udfc6",
       "away_team_name": "Los Suns de PFKNR",
       "home_score": 248.0,
-      "away_score": 349.0,
+      "away_score": 363.0,
       "home_games_remaining": null,
       "away_games_remaining": null,
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 14 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "ESPN lists 13 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
     },
     {
       "home_team_id": 9,
       "away_team_id": 6,
       "home_team_name": "La Guillotina Saiyans \u26a1\ufe0f",
       "away_team_name": "Las Villas ENDGAME",
-      "home_score": 263.0,
+      "home_score": 262.0,
       "away_score": 246.0,
       "home_games_remaining": null,
       "away_games_remaining": null,
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 14 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "ESPN lists 13 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
     },
     {
       "home_team_id": 20,
@@ -60,7 +60,7 @@
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 14 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "ESPN lists 13 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
     },
     {
       "home_team_id": 24,
@@ -74,35 +74,35 @@
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 14 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "ESPN lists 13 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
     },
     {
       "home_team_id": 16,
       "away_team_id": 17,
       "home_team_name": "El TumbaCuello \ud83c\udfc6\ud83c\udfc6",
       "away_team_name": "El Mostroso",
-      "home_score": 294.0,
-      "away_score": 207.0,
+      "home_score": 300.0,
+      "away_score": 221.0,
       "home_games_remaining": null,
       "away_games_remaining": null,
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 14 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "ESPN lists 13 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
     },
     {
       "home_team_id": 26,
       "away_team_id": 3,
       "home_team_name": "Morrisville Fundamental",
       "away_team_name": "Morovis  El Frio \ud83c\udfc6",
-      "home_score": 240.0,
-      "away_score": 225.0,
+      "home_score": 241.0,
+      "away_score": 235.0,
       "home_games_remaining": null,
       "away_games_remaining": null,
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 14 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "ESPN lists 13 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
     }
   ]
 }
