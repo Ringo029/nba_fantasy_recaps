@@ -12,8 +12,8 @@
       "ties": 0,
       "rank": 1,
       "playoff_seed": 1,
-      "power_rank": 2,
-      "power_movement": "Unchanged"
+      "power_rank": 1,
+      "power_movement": "Up 1"
     },
     {
       "team_id": 17,
@@ -23,8 +23,8 @@
       "ties": 0,
       "rank": 1,
       "playoff_seed": 2,
-      "power_rank": 3,
-      "power_movement": "Down 2"
+      "power_rank": 4,
+      "power_movement": "Down 3"
     },
     {
       "team_id": 9,
@@ -34,8 +34,8 @@
       "ties": 0,
       "rank": 3,
       "playoff_seed": 3,
-      "power_rank": 4,
-      "power_movement": "Down 1"
+      "power_rank": 3,
+      "power_movement": "Unchanged"
     },
     {
       "team_id": 23,
@@ -45,8 +45,8 @@
       "ties": 0,
       "rank": 4,
       "playoff_seed": 4,
-      "power_rank": 1,
-      "power_movement": "Up 5"
+      "power_rank": 2,
+      "power_movement": "Up 4"
     },
     {
       "team_id": 26,
@@ -56,8 +56,8 @@
       "ties": 0,
       "rank": 4,
       "playoff_seed": 5,
-      "power_rank": 8,
-      "power_movement": "Down 4"
+      "power_rank": 6,
+      "power_movement": "Down 2"
     },
     {
       "team_id": 6,
@@ -78,8 +78,8 @@
       "ties": 0,
       "rank": 7,
       "playoff_seed": 7,
-      "power_rank": 6,
-      "power_movement": "Down 1"
+      "power_rank": 8,
+      "power_movement": "Down 3"
     },
     {
       "team_id": 18,
@@ -93,26 +93,26 @@
       "power_movement": "Up 1"
     },
     {
-      "team_id": 25,
-      "team_name": "Ringo's Cool Team",
-      "wins": 3,
-      "losses": 4,
-      "ties": 0,
-      "rank": 7,
-      "playoff_seed": 9,
-      "power_rank": 13,
-      "power_movement": "Down 4"
-    },
-    {
       "team_id": 4,
       "team_name": "Minneapolis Lakers \ud83c\udfc6",
       "wins": 3,
       "losses": 4,
       "ties": 0,
       "rank": 7,
+      "playoff_seed": 9,
+      "power_rank": 10,
+      "power_movement": "Up 1"
+    },
+    {
+      "team_id": 25,
+      "team_name": "Ringo's Cool Team",
+      "wins": 3,
+      "losses": 4,
+      "ties": 0,
+      "rank": 7,
       "playoff_seed": 10,
       "power_rank": 12,
-      "power_movement": "Down 1"
+      "power_movement": "Down 3"
     },
     {
       "team_id": 5,
@@ -122,8 +122,8 @@
       "ties": 0,
       "rank": 7,
       "playoff_seed": 11,
-      "power_rank": 10,
-      "power_movement": "Up 2"
+      "power_rank": 11,
+      "power_movement": "Up 1"
     },
     {
       "team_id": 20,
@@ -133,8 +133,8 @@
       "ties": 0,
       "rank": 7,
       "playoff_seed": 12,
-      "power_rank": 11,
-      "power_movement": "Up 2"
+      "power_rank": 13,
+      "power_movement": "Unchanged"
     },
     {
       "team_id": 24,
