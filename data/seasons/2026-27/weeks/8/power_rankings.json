@@ -23,16 +23,16 @@
       "power_movement": "Up 2"
     },
     {
-      "team_id": 9,
-      "team_name": "La Guillotina Saiyans \u26a1\ufe0f",
+      "team_id": 6,
+      "team_name": "Las Villas ENDGAME",
       "power_rank": 4,
-      "power_movement": "Down 1"
+      "power_movement": "Up 4"
     },
     {
-      "team_id": 17,
-      "team_name": "El Mostroso",
+      "team_id": 9,
+      "team_name": "La Guillotina Saiyans \u26a1\ufe0f",
       "power_rank": 5,
-      "power_movement": "Down 4"
+      "power_movement": "Down 2"
     },
     {
       "team_id": 26,
@@ -47,10 +47,10 @@
       "power_movement": "Unchanged"
     },
     {
-      "team_id": 6,
-      "team_name": "Las Villas ENDGAME",
+      "team_id": 17,
+      "team_name": "El Mostroso",
       "power_rank": 8,
-      "power_movement": "Unchanged"
+      "power_movement": "Down 7"
     },
     {
       "team_id": 18,
