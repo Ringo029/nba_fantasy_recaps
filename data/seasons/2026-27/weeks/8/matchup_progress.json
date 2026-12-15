@@ -2,7 +2,7 @@
   "schema_version": 1,
   "season_id": "2026-27",
   "period_id": 8,
-  "status": "provisional",
+  "status": "final",
   "period_start": "2026-12-07",
   "period_end": "2026-12-13",
   "matchups": [
@@ -18,7 +18,7 @@
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 0 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     },
     {
       "home_team_id": 4,
@@ -32,21 +32,21 @@
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 0 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     },
     {
       "home_team_id": 9,
       "away_team_id": 6,
       "home_team_name": "La Guillotina Saiyans \u26a1\ufe0f",
       "away_team_name": "Las Villas ENDGAME",
-      "home_score": 432.0,
+      "home_score": 431.0,
       "away_score": 477.0,
       "home_games_remaining": null,
       "away_games_remaining": null,
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 0 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     },
     {
       "home_team_id": 20,
@@ -54,13 +54,13 @@
       "home_team_name": "BBQ CHICKEN MADNESS",
       "away_team_name": "La Escuelita",
       "home_score": 367.0,
-      "away_score": 490.0,
+      "away_score": 489.0,
       "home_games_remaining": null,
       "away_games_remaining": null,
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 0 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     },
     {
       "home_team_id": 24,
@@ -74,7 +74,7 @@
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 0 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     },
     {
       "home_team_id": 16,
@@ -88,7 +88,7 @@
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 0 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     },
     {
       "home_team_id": 26,
@@ -96,13 +96,13 @@
       "home_team_name": "Morrisville Fundamental",
       "away_team_name": "Morovis  El Frio \ud83c\udfc6",
       "home_score": 459.0,
-      "away_score": 414.0,
+      "away_score": 415.0,
       "home_games_remaining": null,
       "away_games_remaining": null,
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 0 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     }
   ]
 }

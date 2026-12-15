@@ -6,7 +6,7 @@
     "team_of_period": "Los Suns de PFKNR with 602 pts",
     "mvp": "Scottie Barnes (Los Suns de PFKNR) with 110 pts",
     "widest_margin": "El TumbaCuello \ud83c\udfc6\ud83c\udfc6 (514) def. El Mostroso (350) \u2014 margin 164 pts",
-    "closest_matchup": "Las Villas ENDGAME (477) def. La Guillotina Saiyans \u26a1\ufe0f (432) \u2014 margin 45 pts",
+    "closest_matchup": "Morrisville Fundamental (459) def. Morovis  El Frio \ud83c\udfc6 (415) \u2014 margin 44 pts",
     "highest_scoring_loss": "Minneapolis Lakers \ud83c\udfc6 with 500 pts",
     "lowest_scoring_win": "Barrio Cerrillos \ud83c\udfc6 with 401 pts",
     "weekly_average_line": "League average: 440.9 pts",
@@ -26,14 +26,14 @@
     ],
     "storylines": [
       "El TumbaCuello \ud83c\udfc6\ud83c\udfc6 (514) def. El Mostroso (350) \u2014 margin 164 pts.",
-      "La Escuelita (490) def. BBQ CHICKEN MADNESS (367) \u2014 margin 123 pts.",
+      "La Escuelita (489) def. BBQ CHICKEN MADNESS (367) \u2014 margin 122 pts.",
       "Barrio Cerrillos \ud83c\udfc6 (401) def. Ringo's Cool Team (285) \u2014 margin 116 pts.",
       "Los Suns de PFKNR (602) def. Minneapolis Lakers \ud83c\udfc6 (500) \u2014 margin 102 pts.",
       "Bench warming brick layers unit (478) def. DX\u270c\ud83c\udffetwo words SUC-K IT!! (404) \u2014 margin 74 pts.",
-      "Las Villas ENDGAME (477) def. La Guillotina Saiyans \u26a1\ufe0f (432) \u2014 margin 45 pts.",
-      "Morrisville Fundamental (459) def. Morovis  El Frio \ud83c\udfc6 (414) \u2014 margin 45 pts.",
+      "Las Villas ENDGAME (477) def. La Guillotina Saiyans \u26a1\ufe0f (431) \u2014 margin 46 pts.",
+      "Morrisville Fundamental (459) def. Morovis  El Frio \ud83c\udfc6 (415) \u2014 margin 44 pts.",
       "Highest team score: Los Suns de PFKNR with 602 pts.",
-      "Closest matchup: Las Villas ENDGAME (477) def. La Guillotina Saiyans \u26a1\ufe0f (432) \u2014 margin 45 pts.",
+      "Closest matchup: Morrisville Fundamental (459) def. Morovis  El Frio \ud83c\udfc6 (415) \u2014 margin 44 pts.",
       "Biggest win: El TumbaCuello \ud83c\udfc6\ud83c\udfc6 (514) def. El Mostroso (350) \u2014 margin 164 pts."
     ],
     "scoring_table": [
@@ -67,11 +67,11 @@
       {
         "team_id": 18,
         "team_name": "La Escuelita",
-        "points": 490.0,
+        "points": 489.0,
         "opponent_points": 367.0,
         "opponent_name": "BBQ CHICKEN MADNESS",
         "result": "W",
-        "margin": 123.0
+        "margin": 122.0
       },
       {
         "team_id": 24,
@@ -86,37 +86,37 @@
         "team_id": 6,
         "team_name": "Las Villas ENDGAME",
         "points": 477.0,
-        "opponent_points": 432.0,
+        "opponent_points": 431.0,
         "opponent_name": "La Guillotina Saiyans \u26a1\ufe0f",
         "result": "W",
-        "margin": 45.0
+        "margin": 46.0
       },
       {
         "team_id": 26,
         "team_name": "Morrisville Fundamental",
         "points": 459.0,
-        "opponent_points": 414.0,
+        "opponent_points": 415.0,
         "opponent_name": "Morovis  El Frio \ud83c\udfc6",
         "result": "W",
-        "margin": 45.0
+        "margin": 44.0
       },
       {
         "team_id": 9,
         "team_name": "La Guillotina Saiyans \u26a1\ufe0f",
-        "points": 432.0,
+        "points": 431.0,
         "opponent_points": 477.0,
         "opponent_name": "Las Villas ENDGAME",
         "result": "L",
-        "margin": 45.0
+        "margin": 46.0
       },
       {
         "team_id": 3,
         "team_name": "Morovis  El Frio \ud83c\udfc6",
-        "points": 414.0,
+        "points": 415.0,
         "opponent_points": 459.0,
         "opponent_name": "Morrisville Fundamental",
         "result": "L",
-        "margin": 45.0
+        "margin": 44.0
       },
       {
         "team_id": 22,
@@ -140,10 +140,10 @@
         "team_id": 20,
         "team_name": "BBQ CHICKEN MADNESS",
         "points": 367.0,
-        "opponent_points": 490.0,
+        "opponent_points": 489.0,
         "opponent_name": "La Escuelita",
         "result": "L",
-        "margin": 123.0
+        "margin": 122.0
       },
       {
         "team_id": 17,
