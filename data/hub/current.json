@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "season_id": "2026-27",
-  "snapshot_id": "20261216T193043Z",
-  "generated_at": "2026-12-16T19:30:43Z",
-  "source_updated_at": "2026-12-16T19:30:41Z",
+  "snapshot_id": "20261216T212504Z",
+  "generated_at": "2026-12-16T21:25:04Z",
+  "source_updated_at": "2026-12-16T21:25:03Z",
   "matchup_period_id": 9,
   "period_start": "2026-12-14",
   "period_end": "2026-12-20",
@@ -28,7 +28,7 @@
     "season_id": "2026-27",
     "period_id": 8,
     "status": "final",
-    "generated_at": "2026-12-16T11:56:32Z",
+    "generated_at": "2026-12-16T21:25:00Z",
     "url": "seasons/2026-27/recaps/period-08.html",
     "summary": "Week 8 \u00b7 Dec 7\u201313 (Final) | 2026-12-07 to 2026-12-13 America/New_York | Team of the period: Los Suns de PFKNR with 602 pts | MVP: Scottie Barnes (Los Suns de PFKNR) with 110 pts | Closest: Morrisville Fundamental (459) def. Morovis  El Frio \ud83c\udfc6 (415) \u2014 margin 44 pts",
     "awards": {
