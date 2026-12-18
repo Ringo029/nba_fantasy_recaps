@@ -6,13 +6,13 @@
       "season_id": "2026-27",
       "period_id": 9,
       "status": "provisional",
-      "generated_at": "2026-12-18T05:56:14Z",
+      "generated_at": "2026-12-18T12:59:05Z",
       "url": "seasons/2026-27/recaps/period-09.html",
-      "summary": "Week 9 \u00b7 Dec 14\u201320 (This week) | 2026-12-14 to 2026-12-20 America/New_York | Team of the period: El Mostroso with 548 pts | MVP: Cooper Flagg (El Mostroso) with 113 pts | Closest: Morrisville Fundamental (382) def. DX\u270c\ud83c\udffetwo words SUC-K IT!! (379) \u2014 margin 3 pts",
+      "summary": "Week 9 \u00b7 Dec 14\u201320 (This week) | 2026-12-14 to 2026-12-20 America/New_York | Team of the period: El Mostroso with 549 pts | MVP: Cooper Flagg (El Mostroso) with 113 pts | Closest: Morrisville Fundamental (382) def. DX\u270c\ud83c\udffetwo words SUC-K IT!! (379) \u2014 margin 3 pts",
       "awards": {
-        "team_of_period": "El Mostroso with 548 pts",
+        "team_of_period": "El Mostroso with 549 pts",
         "mvp": "Cooper Flagg (El Mostroso) with 113 pts",
-        "widest_margin": "El Mostroso (548) def. Morovis  El Frio \ud83c\udfc6 (255) \u2014 margin 293 pts",
+        "widest_margin": "El Mostroso (549) def. Morovis  El Frio \ud83c\udfc6 (255) \u2014 margin 294 pts",
         "closest_matchup": "Morrisville Fundamental (382) def. DX\u270c\ud83c\udffetwo words SUC-K IT!! (379) \u2014 margin 3 pts",
         "highest_scoring_loss": "Minneapolis Lakers \ud83c\udfc6 with 409 pts",
         "lowest_scoring_win": "El TumbaCuello \ud83c\udfc6\ud83c\udfc6 with 315 pts",
@@ -32,26 +32,26 @@
           }
         ],
         "storylines": [
-          "El Mostroso (548) def. Morovis  El Frio \ud83c\udfc6 (255) \u2014 margin 293 pts.",
+          "El Mostroso (549) def. Morovis  El Frio \ud83c\udfc6 (255) \u2014 margin 294 pts.",
           "Los Suns de PFKNR (384) def. BBQ CHICKEN MADNESS (282) \u2014 margin 102 pts.",
           "La Guillotina Saiyans \u26a1\ufe0f (414) def. Ringo's Cool Team (328) \u2014 margin 86 pts.",
           "Barrio Cerrillos \ud83c\udfc6 (442) def. Minneapolis Lakers \ud83c\udfc6 (409) \u2014 margin 33 pts.",
           "El TumbaCuello \ud83c\udfc6\ud83c\udfc6 (315) def. La Escuelita (295) \u2014 margin 20 pts.",
           "Las Villas ENDGAME (333) def. Bench warming brick layers unit (328) \u2014 margin 5 pts.",
           "Morrisville Fundamental (382) def. DX\u270c\ud83c\udffetwo words SUC-K IT!! (379) \u2014 margin 3 pts.",
-          "Highest team score: El Mostroso with 548 pts.",
+          "Highest team score: El Mostroso with 549 pts.",
           "Closest matchup: Morrisville Fundamental (382) def. DX\u270c\ud83c\udffetwo words SUC-K IT!! (379) \u2014 margin 3 pts.",
-          "Biggest win: El Mostroso (548) def. Morovis  El Frio \ud83c\udfc6 (255) \u2014 margin 293 pts."
+          "Biggest win: El Mostroso (549) def. Morovis  El Frio \ud83c\udfc6 (255) \u2014 margin 294 pts."
         ],
         "scoring_table": [
           {
             "team_id": 17,
             "team_name": "El Mostroso",
-            "points": 548.0,
+            "points": 549.0,
             "opponent_points": 255.0,
             "opponent_name": "Morovis  El Frio \ud83c\udfc6",
             "result": "W",
-            "margin": 293.0
+            "margin": 294.0
           },
           {
             "team_id": 5,
@@ -165,10 +165,10 @@
             "team_id": 3,
             "team_name": "Morovis  El Frio \ud83c\udfc6",
             "points": 255.0,
-            "opponent_points": 548.0,
+            "opponent_points": 549.0,
             "opponent_name": "El Mostroso",
             "result": "L",
-            "margin": 293.0
+            "margin": 294.0
           }
         ],
         "top_performances": [

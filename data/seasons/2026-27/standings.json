@@ -78,8 +78,8 @@
       "ties": 0,
       "rank": 7,
       "playoff_seed": 7,
-      "power_rank": 9,
-      "power_movement": "Down 6"
+      "power_rank": 8,
+      "power_movement": "Down 5"
     },
     {
       "team_id": 5,
@@ -133,8 +133,8 @@
       "ties": 0,
       "rank": 10,
       "playoff_seed": 12,
-      "power_rank": 8,
-      "power_movement": "Down 1"
+      "power_rank": 9,
+      "power_movement": "Down 2"
     },
     {
       "team_id": 25,
