@@ -6,15 +6,15 @@
     "team_of_period": "El Mostroso with 847 pts",
     "mvp": "Cooper Flagg (El Mostroso) with 169 pts",
     "widest_margin": "El Mostroso (847) def. Morovis  El Frio \ud83c\udfc6 (439) \u2014 margin 408 pts",
-    "closest_matchup": "Barrio Cerrillos \ud83c\udfc6 (710) def. Minneapolis Lakers \ud83c\udfc6 (680) \u2014 margin 30 pts",
-    "highest_scoring_loss": "Minneapolis Lakers \ud83c\udfc6 with 680 pts",
+    "closest_matchup": "Barrio Cerrillos \ud83c\udfc6 (710) def. Minneapolis Lakers \ud83c\udfc6 (679) \u2014 margin 31 pts",
+    "highest_scoring_loss": "Minneapolis Lakers \ud83c\udfc6 with 679 pts",
     "lowest_scoring_win": "El TumbaCuello \ud83c\udfc6\ud83c\udfc6 with 502 pts",
-    "weekly_average_line": "League average: 571.3 pts",
+    "weekly_average_line": "League average: 571.2 pts",
     "highest_scoring_loss_teams": [
       {
         "team_id": 4,
         "team_name": "Minneapolis Lakers \ud83c\udfc6",
-        "points": 680.0
+        "points": 679.0
       }
     ],
     "lowest_scoring_win_teams": [
@@ -31,9 +31,9 @@
       "Morrisville Fundamental (603) def. DX\u270c\ud83c\udffetwo words SUC-K IT!! (541) \u2014 margin 62 pts.",
       "Las Villas ENDGAME (540) def. Bench warming brick layers unit (499) \u2014 margin 41 pts.",
       "El TumbaCuello \ud83c\udfc6\ud83c\udfc6 (502) def. La Escuelita (464) \u2014 margin 38 pts.",
-      "Barrio Cerrillos \ud83c\udfc6 (710) def. Minneapolis Lakers \ud83c\udfc6 (680) \u2014 margin 30 pts.",
+      "Barrio Cerrillos \ud83c\udfc6 (710) def. Minneapolis Lakers \ud83c\udfc6 (679) \u2014 margin 31 pts.",
       "Highest team score: El Mostroso with 847 pts.",
-      "Closest matchup: Barrio Cerrillos \ud83c\udfc6 (710) def. Minneapolis Lakers \ud83c\udfc6 (680) \u2014 margin 30 pts.",
+      "Closest matchup: Barrio Cerrillos \ud83c\udfc6 (710) def. Minneapolis Lakers \ud83c\udfc6 (679) \u2014 margin 31 pts.",
       "Biggest win: El Mostroso (847) def. Morovis  El Frio \ud83c\udfc6 (439) \u2014 margin 408 pts."
     ],
     "scoring_table": [
@@ -50,19 +50,19 @@
         "team_id": 5,
         "team_name": "Barrio Cerrillos \ud83c\udfc6",
         "points": 710.0,
-        "opponent_points": 680.0,
+        "opponent_points": 679.0,
         "opponent_name": "Minneapolis Lakers \ud83c\udfc6",
         "result": "W",
-        "margin": 30.0
+        "margin": 31.0
       },
       {
         "team_id": 4,
         "team_name": "Minneapolis Lakers \ud83c\udfc6",
-        "points": 680.0,
+        "points": 679.0,
         "opponent_points": 710.0,
         "opponent_name": "Barrio Cerrillos \ud83c\udfc6",
         "result": "L",
-        "margin": 30.0
+        "margin": 31.0
       },
       {
         "team_id": 9,
@@ -173,7 +173,7 @@
       {
         "player_name": "Austin Reaves",
         "team_name": "Minneapolis Lakers \ud83c\udfc6",
-        "points": 124.0
+        "points": 123.0
       },
       {
         "player_name": "Victor Wembanyama",

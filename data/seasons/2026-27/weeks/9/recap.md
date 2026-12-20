@@ -8,13 +8,13 @@ Dates: 2026-12-14 to 2026-12-20 (America/New_York).
 - Team of the period: El Mostroso with 847 pts
 - MVP: Cooper Flagg (El Mostroso) with 169 pts
 - Widest margin: El Mostroso (847) def. Morovis  El Frio 🏆 (439) — margin 408 pts
-- Closest matchup: Barrio Cerrillos 🏆 (710) def. Minneapolis Lakers 🏆 (680) — margin 30 pts
+- Closest matchup: Barrio Cerrillos 🏆 (710) def. Minneapolis Lakers 🏆 (679) — margin 31 pts
 
 ## Weekly highlights
 
-- Highest-scoring loss: Minneapolis Lakers 🏆 with 680 pts
+- Highest-scoring loss: Minneapolis Lakers 🏆 with 679 pts
 - Lowest-scoring win: El TumbaCuello 🏆🏆 with 502 pts
-- League average: 571.3 pts
+- League average: 571.2 pts
 
 ## Results
 
@@ -24,16 +24,16 @@ Dates: 2026-12-14 to 2026-12-20 (America/New_York).
 - Morrisville Fundamental (603) def. DX✌🏾two words SUC-K IT!! (541) — margin 62 pts.
 - Las Villas ENDGAME (540) def. Bench warming brick layers unit (499) — margin 41 pts.
 - El TumbaCuello 🏆🏆 (502) def. La Escuelita (464) — margin 38 pts.
-- Barrio Cerrillos 🏆 (710) def. Minneapolis Lakers 🏆 (680) — margin 30 pts.
+- Barrio Cerrillos 🏆 (710) def. Minneapolis Lakers 🏆 (679) — margin 31 pts.
 - Highest team score: El Mostroso with 847 pts.
-- Closest matchup: Barrio Cerrillos 🏆 (710) def. Minneapolis Lakers 🏆 (680) — margin 30 pts.
+- Closest matchup: Barrio Cerrillos 🏆 (710) def. Minneapolis Lakers 🏆 (679) — margin 31 pts.
 - Biggest win: El Mostroso (847) def. Morovis  El Frio 🏆 (439) — margin 408 pts.
 
 ## Weekly scoring
 
 - El Mostroso: 847.0 (W) vs Morovis  El Frio 🏆 439.0
-- Barrio Cerrillos 🏆: 710.0 (W) vs Minneapolis Lakers 🏆 680.0
-- Minneapolis Lakers 🏆: 680.0 (L) vs Barrio Cerrillos 🏆 710.0
+- Barrio Cerrillos 🏆: 710.0 (W) vs Minneapolis Lakers 🏆 679.0
+- Minneapolis Lakers 🏆: 679.0 (L) vs Barrio Cerrillos 🏆 710.0
 - La Guillotina Saiyans ⚡️: 668.0 (W) vs Ringo's Cool Team 542.0
 - Morrisville Fundamental: 603.0 (W) vs DX✌🏾two words SUC-K IT!! 541.0
 - Los Suns de PFKNR: 598.0 (W) vs BBQ CHICKEN MADNESS 365.0
@@ -49,14 +49,14 @@ Dates: 2026-12-14 to 2026-12-20 (America/New_York).
 ## Top performances
 
 - Cooper Flagg (El Mostroso): 169.0
-- Austin Reaves (Minneapolis Lakers 🏆): 124.0
+- Austin Reaves (Minneapolis Lakers 🏆): 123.0
 - Victor Wembanyama (Minneapolis Lakers 🏆): 115.0
 - Jalen Suggs (El Mostroso): 102.0
 - Giannis Antetokounmpo (DX✌🏾two words SUC-K IT!!): 101.0
 
 ## Matchups
 
-- Minneapolis Lakers 🏆 680.0 , Barrio Cerrillos 🏆 710.0
+- Minneapolis Lakers 🏆 679.0 , Barrio Cerrillos 🏆 710.0
 - Ringo's Cool Team 542.0 , La Guillotina Saiyans ⚡️ 668.0
 - Los Suns de PFKNR 598.0 , BBQ CHICKEN MADNESS 365.0
 - Las Villas ENDGAME 540.0 , Bench warming brick layers unit 499.0
