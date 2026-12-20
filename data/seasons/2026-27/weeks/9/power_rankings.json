@@ -17,16 +17,16 @@
       "power_movement": "Up 3"
     },
     {
-      "team_id": 22,
-      "team_name": "DX\u270c\ud83c\udffetwo words SUC-K IT!!",
-      "power_rank": 3,
-      "power_movement": "Down 1"
-    },
-    {
       "team_id": 23,
       "team_name": "Los Suns de PFKNR",
+      "power_rank": 3,
+      "power_movement": "Down 2"
+    },
+    {
+      "team_id": 22,
+      "team_name": "DX\u270c\ud83c\udffetwo words SUC-K IT!!",
       "power_rank": 4,
-      "power_movement": "Down 3"
+      "power_movement": "Down 2"
     },
     {
       "team_id": 26,
