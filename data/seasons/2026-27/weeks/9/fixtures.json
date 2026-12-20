@@ -40,7 +40,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910130",
@@ -55,7 +55,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910158",
@@ -70,7 +70,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910118",
@@ -85,7 +85,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910134",
@@ -100,7 +100,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910114",
@@ -115,7 +115,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910129",
@@ -130,7 +130,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910142",
@@ -145,7 +145,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910148",
@@ -160,7 +160,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910108",
@@ -175,7 +175,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910125",
@@ -190,7 +190,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910153",
@@ -205,7 +205,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910109",
@@ -220,7 +220,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910128",
@@ -235,7 +235,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910141",
@@ -250,7 +250,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910157",
@@ -265,7 +265,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910113",
@@ -280,7 +280,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910105",
@@ -295,7 +295,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910122",
@@ -310,7 +310,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910137",
@@ -325,7 +325,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910149",
@@ -340,7 +340,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910111",
@@ -355,7 +355,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910126",
@@ -370,7 +370,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910135",
@@ -385,7 +385,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910106",
@@ -400,7 +400,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910121",
@@ -415,7 +415,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910146",
@@ -430,7 +430,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910131",
@@ -445,7 +445,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910112",
@@ -460,7 +460,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910119",
@@ -475,7 +475,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910151",
@@ -490,7 +490,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910116",
@@ -505,7 +505,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910145",
@@ -520,7 +520,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910127",
@@ -535,7 +535,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910143",
@@ -550,7 +550,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910115",
@@ -565,7 +565,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910123",
@@ -580,7 +580,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910144",
@@ -595,7 +595,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910155",
@@ -610,7 +610,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910133",
@@ -625,7 +625,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910154",
@@ -640,7 +640,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910124",
@@ -655,7 +655,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910136",
@@ -670,7 +670,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910152",
@@ -685,7 +685,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910107",
@@ -700,7 +700,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910117",
@@ -715,7 +715,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910104",
@@ -730,7 +730,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910139",
@@ -745,7 +745,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910150",
@@ -760,7 +760,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910110",
@@ -775,7 +775,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910140",
@@ -790,7 +790,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910132",
@@ -805,7 +805,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910156",
@@ -820,7 +820,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910147",
@@ -835,7 +835,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     },
     {
       "game_id": "401910138",
@@ -850,7 +850,7 @@
       "game_status": "unknown",
       "confirmed": false,
       "source": "espn_api.requests.espn_requests.get_pro_schedule view=proTeamSchedules_wl",
-      "fetched_at": "2026-12-20T12:53:43Z"
+      "fetched_at": "2026-12-20T19:24:05Z"
     }
   ],
   "note": "Scheduled future games counts games whose status is unknown and whose tipoff is still ahead. Game status is unavailable, so this is not an exact remaining-game count. Games whose tipoff has already passed are not labeled completed."
