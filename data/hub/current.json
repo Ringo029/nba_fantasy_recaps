@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "season_id": "2026-27",
-  "snapshot_id": "20261219T212824Z",
-  "generated_at": "2026-12-19T21:28:24Z",
-  "source_updated_at": "2026-12-19T21:28:23Z",
+  "snapshot_id": "20261220T000217Z",
+  "generated_at": "2026-12-20T00:02:17Z",
+  "source_updated_at": "2026-12-20T00:02:16Z",
   "matchup_period_id": 9,
   "period_start": "2026-12-14",
   "period_end": "2026-12-20",
@@ -21,14 +21,14 @@
   "warnings": [
     "Win probabilities are not published.",
     "Matchup 9 scores are ESPN box-score totals for that matchup. Season points-for on the live league were not used.",
-    "Fixture source is the ESPN fantasy pro schedule, not the NBA official schedule. Games in this matchup: 55. Scheduled future games: 14. Game status is unavailable, so this is not an exact remaining-game count. Games whose tipoff has already passed are not labeled completed."
+    "Fixture source is the ESPN fantasy pro schedule, not the NBA official schedule. Games in this matchup: 55. Scheduled future games: 12. Game status is unavailable, so this is not an exact remaining-game count. Games whose tipoff has already passed are not labeled completed."
   ],
   "power_formula": "power_score = 0.625 * normalized season points-for/points-against + 0.375 * normalized matchup-period points. Strength of schedule is not a component.",
   "latest_final_recap": {
     "season_id": "2026-27",
     "period_id": 8,
     "status": "final",
-    "generated_at": "2026-12-19T19:19:55Z",
+    "generated_at": "2026-12-20T00:02:13Z",
     "url": "seasons/2026-27/recaps/period-08.html",
     "summary": "Week 8 \u00b7 Dec 7\u201313 (Final) | 2026-12-07 to 2026-12-13 America/New_York | Team of the period: Los Suns de PFKNR with 602 pts | MVP: Scottie Barnes (Los Suns de PFKNR) with 110 pts | Closest: Morrisville Fundamental (460) def. Morovis  El Frio \ud83c\udfc6 (415) \u2014 margin 45 pts",
     "awards": {
