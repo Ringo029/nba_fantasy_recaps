@@ -1,6 +1,6 @@
 # Week 9 · Dec 14–20
 
-This week
+Final
 Dates: 2026-12-14 to 2026-12-20 (America/New_York).
 
 ## Awards

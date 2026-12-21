@@ -2,7 +2,7 @@
   "schema_version": 1,
   "season_id": "2026-27",
   "period_id": 9,
-  "status": "provisional",
+  "status": "final",
   "period_start": "2026-12-14",
   "period_end": "2026-12-20",
   "matchups": [
@@ -18,7 +18,7 @@
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 0 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     },
     {
       "home_team_id": 25,
@@ -32,7 +32,7 @@
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 0 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     },
     {
       "home_team_id": 23,
@@ -46,7 +46,7 @@
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 0 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     },
     {
       "home_team_id": 6,
@@ -60,7 +60,7 @@
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 0 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     },
     {
       "home_team_id": 18,
@@ -74,7 +74,7 @@
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 0 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     },
     {
       "home_team_id": 22,
@@ -88,7 +88,7 @@
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 0 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     },
     {
       "home_team_id": 17,
@@ -102,7 +102,7 @@
       "home_projected_finish": null,
       "away_projected_finish": null,
       "projection_basis": "unavailable",
-      "projection_note": "ESPN lists 0 games with tipoffs still ahead and unknown status. That is not an exact remaining-game count or a per-roster projection."
+      "projection_note": "Remaining games are unavailable because the fixture feed failed."
     }
   ]
 }
