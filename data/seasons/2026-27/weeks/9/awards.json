@@ -3,165 +3,165 @@
   "season_id": "2026-27",
   "period_id": 9,
   "awards": {
-    "team_of_period": "El Mostroso with 868 pts",
+    "team_of_period": "El Mostroso with 878 pts",
     "mvp": "Cooper Flagg (El Mostroso) with 169 pts",
-    "widest_margin": "El Mostroso (868) def. Morovis  El Frio \ud83c\udfc6 (499) \u2014 margin 369 pts",
-    "closest_matchup": "Barrio Cerrillos \ud83c\udfc6 (798) def. Minneapolis Lakers \ud83c\udfc6 (785) \u2014 margin 13 pts",
-    "highest_scoring_loss": "Minneapolis Lakers \ud83c\udfc6 with 785 pts",
-    "lowest_scoring_win": "Las Villas ENDGAME with 585 pts",
-    "weekly_average_line": "League average: 632.3 pts",
+    "widest_margin": "El Mostroso (878) def. Morovis  El Frio \ud83c\udfc6 (498) \u2014 margin 380 pts",
+    "closest_matchup": "Barrio Cerrillos \ud83c\udfc6 (799) def. Minneapolis Lakers \ud83c\udfc6 (796) \u2014 margin 3 pts",
+    "highest_scoring_loss": "Minneapolis Lakers \ud83c\udfc6 with 796 pts",
+    "lowest_scoring_win": "Las Villas ENDGAME with 600 pts",
+    "weekly_average_line": "League average: 639.4 pts",
     "highest_scoring_loss_teams": [
       {
         "team_id": 4,
         "team_name": "Minneapolis Lakers \ud83c\udfc6",
-        "points": 785.0
+        "points": 796.0
       }
     ],
     "lowest_scoring_win_teams": [
       {
         "team_id": 6,
         "team_name": "Las Villas ENDGAME",
-        "points": 585.0
+        "points": 600.0
       }
     ],
     "storylines": [
-      "El Mostroso (868) def. Morovis  El Frio \ud83c\udfc6 (499) \u2014 margin 369 pts.",
-      "Los Suns de PFKNR (642) def. BBQ CHICKEN MADNESS (377) \u2014 margin 265 pts.",
-      "La Guillotina Saiyans \u26a1\ufe0f (741) def. Ringo's Cool Team (625) \u2014 margin 116 pts.",
-      "El TumbaCuello \ud83c\udfc6\ud83c\udfc6 (630) def. La Escuelita (515) \u2014 margin 115 pts.",
-      "Morrisville Fundamental (633) def. DX\u270c\ud83c\udffetwo words SUC-K IT!! (598) \u2014 margin 35 pts.",
-      "Las Villas ENDGAME (585) def. Bench warming brick layers unit (556) \u2014 margin 29 pts.",
-      "Barrio Cerrillos \ud83c\udfc6 (798) def. Minneapolis Lakers \ud83c\udfc6 (785) \u2014 margin 13 pts.",
-      "Highest team score: El Mostroso with 868 pts.",
-      "Closest matchup: Barrio Cerrillos \ud83c\udfc6 (798) def. Minneapolis Lakers \ud83c\udfc6 (785) \u2014 margin 13 pts.",
-      "Biggest win: El Mostroso (868) def. Morovis  El Frio \ud83c\udfc6 (499) \u2014 margin 369 pts."
+      "El Mostroso (878) def. Morovis  El Frio \ud83c\udfc6 (498) \u2014 margin 380 pts.",
+      "Los Suns de PFKNR (645) def. BBQ CHICKEN MADNESS (388) \u2014 margin 257 pts.",
+      "La Guillotina Saiyans \u26a1\ufe0f (754) def. Ringo's Cool Team (626) \u2014 margin 128 pts.",
+      "El TumbaCuello \ud83c\udfc6\ud83c\udfc6 (643) def. La Escuelita (520) \u2014 margin 123 pts.",
+      "Las Villas ENDGAME (600) def. Bench warming brick layers unit (563) \u2014 margin 37 pts.",
+      "Morrisville Fundamental (633) def. DX\u270c\ud83c\udffetwo words SUC-K IT!! (609) \u2014 margin 24 pts.",
+      "Barrio Cerrillos \ud83c\udfc6 (799) def. Minneapolis Lakers \ud83c\udfc6 (796) \u2014 margin 3 pts.",
+      "Highest team score: El Mostroso with 878 pts.",
+      "Closest matchup: Barrio Cerrillos \ud83c\udfc6 (799) def. Minneapolis Lakers \ud83c\udfc6 (796) \u2014 margin 3 pts.",
+      "Biggest win: El Mostroso (878) def. Morovis  El Frio \ud83c\udfc6 (498) \u2014 margin 380 pts."
     ],
     "scoring_table": [
       {
         "team_id": 17,
         "team_name": "El Mostroso",
-        "points": 868.0,
-        "opponent_points": 499.0,
+        "points": 878.0,
+        "opponent_points": 498.0,
         "opponent_name": "Morovis  El Frio \ud83c\udfc6",
         "result": "W",
-        "margin": 369.0
+        "margin": 380.0
       },
       {
         "team_id": 5,
         "team_name": "Barrio Cerrillos \ud83c\udfc6",
-        "points": 798.0,
-        "opponent_points": 785.0,
+        "points": 799.0,
+        "opponent_points": 796.0,
         "opponent_name": "Minneapolis Lakers \ud83c\udfc6",
         "result": "W",
-        "margin": 13.0
+        "margin": 3.0
       },
       {
         "team_id": 4,
         "team_name": "Minneapolis Lakers \ud83c\udfc6",
-        "points": 785.0,
-        "opponent_points": 798.0,
+        "points": 796.0,
+        "opponent_points": 799.0,
         "opponent_name": "Barrio Cerrillos \ud83c\udfc6",
         "result": "L",
-        "margin": 13.0
+        "margin": 3.0
       },
       {
         "team_id": 9,
         "team_name": "La Guillotina Saiyans \u26a1\ufe0f",
-        "points": 741.0,
-        "opponent_points": 625.0,
+        "points": 754.0,
+        "opponent_points": 626.0,
         "opponent_name": "Ringo's Cool Team",
         "result": "W",
-        "margin": 116.0
+        "margin": 128.0
       },
       {
         "team_id": 23,
         "team_name": "Los Suns de PFKNR",
-        "points": 642.0,
-        "opponent_points": 377.0,
+        "points": 645.0,
+        "opponent_points": 388.0,
         "opponent_name": "BBQ CHICKEN MADNESS",
         "result": "W",
-        "margin": 265.0
+        "margin": 257.0
+      },
+      {
+        "team_id": 16,
+        "team_name": "El TumbaCuello \ud83c\udfc6\ud83c\udfc6",
+        "points": 643.0,
+        "opponent_points": 520.0,
+        "opponent_name": "La Escuelita",
+        "result": "W",
+        "margin": 123.0
       },
       {
         "team_id": 26,
         "team_name": "Morrisville Fundamental",
         "points": 633.0,
-        "opponent_points": 598.0,
+        "opponent_points": 609.0,
         "opponent_name": "DX\u270c\ud83c\udffetwo words SUC-K IT!!",
         "result": "W",
-        "margin": 35.0
-      },
-      {
-        "team_id": 16,
-        "team_name": "El TumbaCuello \ud83c\udfc6\ud83c\udfc6",
-        "points": 630.0,
-        "opponent_points": 515.0,
-        "opponent_name": "La Escuelita",
-        "result": "W",
-        "margin": 115.0
+        "margin": 24.0
       },
       {
         "team_id": 25,
         "team_name": "Ringo's Cool Team",
-        "points": 625.0,
-        "opponent_points": 741.0,
+        "points": 626.0,
+        "opponent_points": 754.0,
         "opponent_name": "La Guillotina Saiyans \u26a1\ufe0f",
         "result": "L",
-        "margin": 116.0
+        "margin": 128.0
       },
       {
         "team_id": 22,
         "team_name": "DX\u270c\ud83c\udffetwo words SUC-K IT!!",
-        "points": 598.0,
+        "points": 609.0,
         "opponent_points": 633.0,
         "opponent_name": "Morrisville Fundamental",
         "result": "L",
-        "margin": 35.0
+        "margin": 24.0
       },
       {
         "team_id": 6,
         "team_name": "Las Villas ENDGAME",
-        "points": 585.0,
-        "opponent_points": 556.0,
+        "points": 600.0,
+        "opponent_points": 563.0,
         "opponent_name": "Bench warming brick layers unit",
         "result": "W",
-        "margin": 29.0
+        "margin": 37.0
       },
       {
         "team_id": 24,
         "team_name": "Bench warming brick layers unit",
-        "points": 556.0,
-        "opponent_points": 585.0,
+        "points": 563.0,
+        "opponent_points": 600.0,
         "opponent_name": "Las Villas ENDGAME",
         "result": "L",
-        "margin": 29.0
+        "margin": 37.0
       },
       {
         "team_id": 18,
         "team_name": "La Escuelita",
-        "points": 515.0,
-        "opponent_points": 630.0,
+        "points": 520.0,
+        "opponent_points": 643.0,
         "opponent_name": "El TumbaCuello \ud83c\udfc6\ud83c\udfc6",
         "result": "L",
-        "margin": 115.0
+        "margin": 123.0
       },
       {
         "team_id": 3,
         "team_name": "Morovis  El Frio \ud83c\udfc6",
-        "points": 499.0,
-        "opponent_points": 868.0,
+        "points": 498.0,
+        "opponent_points": 878.0,
         "opponent_name": "El Mostroso",
         "result": "L",
-        "margin": 369.0
+        "margin": 380.0
       },
       {
         "team_id": 20,
         "team_name": "BBQ CHICKEN MADNESS",
-        "points": 377.0,
-        "opponent_points": 642.0,
+        "points": 388.0,
+        "opponent_points": 645.0,
         "opponent_name": "Los Suns de PFKNR",
         "result": "L",
-        "margin": 265.0
+        "margin": 257.0
       }
     ],
     "top_performances": [
@@ -173,17 +173,17 @@
       {
         "player_name": "Giannis Antetokounmpo",
         "team_name": "DX\u270c\ud83c\udffetwo words SUC-K IT!!",
-        "points": 131.0
+        "points": 138.0
+      },
+      {
+        "player_name": "Victor Wembanyama",
+        "team_name": "Minneapolis Lakers \ud83c\udfc6",
+        "points": 126.0
       },
       {
         "player_name": "Austin Reaves",
         "team_name": "Minneapolis Lakers \ud83c\udfc6",
         "points": 123.0
-      },
-      {
-        "player_name": "Victor Wembanyama",
-        "team_name": "Minneapolis Lakers \ud83c\udfc6",
-        "points": 122.0
       },
       {
         "player_name": "Devin Booker",
