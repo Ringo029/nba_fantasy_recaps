@@ -3,9 +3,9 @@
   "season_id": "2026-27",
   "period_id": 9,
   "awards": {
-    "team_of_period": "El Mostroso with 942 pts",
+    "team_of_period": "El Mostroso with 941 pts",
     "mvp": "Cooper Flagg (El Mostroso) with 169 pts",
-    "widest_margin": "El Mostroso (942) def. Morovis  El Frio \ud83c\udfc6 (550) \u2014 margin 392 pts",
+    "widest_margin": "El Mostroso (941) def. Morovis  El Frio \ud83c\udfc6 (550) \u2014 margin 391 pts",
     "closest_matchup": "Barrio Cerrillos \ud83c\udfc6 (876) def. Minneapolis Lakers \ud83c\udfc6 (854) \u2014 margin 22 pts",
     "highest_scoring_loss": "Minneapolis Lakers \ud83c\udfc6 with 854 pts",
     "lowest_scoring_win": "El TumbaCuello \ud83c\udfc6\ud83c\udfc6 with 665 pts",
@@ -25,26 +25,26 @@
       }
     ],
     "storylines": [
-      "El Mostroso (942) def. Morovis  El Frio \ud83c\udfc6 (550) \u2014 margin 392 pts.",
+      "El Mostroso (941) def. Morovis  El Frio \ud83c\udfc6 (550) \u2014 margin 391 pts.",
       "Los Suns de PFKNR (693) def. BBQ CHICKEN MADNESS (455) \u2014 margin 238 pts.",
-      "La Guillotina Saiyans \u26a1\ufe0f (801) def. Ringo's Cool Team (679) \u2014 margin 122 pts.",
+      "La Guillotina Saiyans \u26a1\ufe0f (801) def. Ringo's Cool Team (680) \u2014 margin 121 pts.",
       "Morrisville Fundamental (758) def. DX\u270c\ud83c\udffetwo words SUC-K IT!! (644) \u2014 margin 114 pts.",
       "El TumbaCuello \ud83c\udfc6\ud83c\udfc6 (665) def. La Escuelita (610) \u2014 margin 55 pts.",
       "Las Villas ENDGAME (693) def. Bench warming brick layers unit (652) \u2014 margin 41 pts.",
       "Barrio Cerrillos \ud83c\udfc6 (876) def. Minneapolis Lakers \ud83c\udfc6 (854) \u2014 margin 22 pts.",
-      "Highest team score: El Mostroso with 942 pts.",
+      "Highest team score: El Mostroso with 941 pts.",
       "Closest matchup: Barrio Cerrillos \ud83c\udfc6 (876) def. Minneapolis Lakers \ud83c\udfc6 (854) \u2014 margin 22 pts.",
-      "Biggest win: El Mostroso (942) def. Morovis  El Frio \ud83c\udfc6 (550) \u2014 margin 392 pts."
+      "Biggest win: El Mostroso (941) def. Morovis  El Frio \ud83c\udfc6 (550) \u2014 margin 391 pts."
     ],
     "scoring_table": [
       {
         "team_id": 17,
         "team_name": "El Mostroso",
-        "points": 942.0,
+        "points": 941.0,
         "opponent_points": 550.0,
         "opponent_name": "Morovis  El Frio \ud83c\udfc6",
         "result": "W",
-        "margin": 392.0
+        "margin": 391.0
       },
       {
         "team_id": 5,
@@ -68,10 +68,10 @@
         "team_id": 9,
         "team_name": "La Guillotina Saiyans \u26a1\ufe0f",
         "points": 801.0,
-        "opponent_points": 679.0,
+        "opponent_points": 680.0,
         "opponent_name": "Ringo's Cool Team",
         "result": "W",
-        "margin": 122.0
+        "margin": 121.0
       },
       {
         "team_id": 26,
@@ -103,11 +103,11 @@
       {
         "team_id": 25,
         "team_name": "Ringo's Cool Team",
-        "points": 679.0,
+        "points": 680.0,
         "opponent_points": 801.0,
         "opponent_name": "La Guillotina Saiyans \u26a1\ufe0f",
         "result": "L",
-        "margin": 122.0
+        "margin": 121.0
       },
       {
         "team_id": 16,
@@ -149,10 +149,10 @@
         "team_id": 3,
         "team_name": "Morovis  El Frio \ud83c\udfc6",
         "points": 550.0,
-        "opponent_points": 942.0,
+        "opponent_points": 941.0,
         "opponent_name": "El Mostroso",
         "result": "L",
-        "margin": 392.0
+        "margin": 391.0
       },
       {
         "team_id": 20,

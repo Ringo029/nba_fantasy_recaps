@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "label": "Current roster observation at observed_at. These rows are not a historical lineup, a past transaction, or a next-week projection.",
-  "observed_at": "2026-12-22T10:28:16Z",
+  "observed_at": "2026-12-22T10:49:10Z",
   "season_id": "2026-27",
   "matchup_period_id": 10,
   "historical_reconstruction": false,
@@ -1412,7 +1412,7 @@
           "espn_player_id": 4396907,
           "player_name": "Darius Garland",
           "pro_team": "LAC",
-          "lineup_slot": "UT",
+          "lineup_slot": "BE",
           "injury_status": "OUT",
           "injured": true,
           "expected_return_date": null,
@@ -1513,19 +1513,6 @@
           "acquisition_status": "ADD"
         },
         {
-          "espn_player_id": 3914044,
-          "player_name": "Landry Shamet",
-          "pro_team": "NYK",
-          "lineup_slot": "BE",
-          "injury_status": "OUT",
-          "injured": true,
-          "expected_return_date": null,
-          "avg_fantasy_points": 11.19,
-          "games_played": 27.0,
-          "avg_basis": "espn_season_total_applied_average_at_capture",
-          "acquisition_status": "ADD"
-        },
-        {
           "espn_player_id": 4432166,
           "player_name": "Cade Cunningham",
           "pro_team": "DET",
@@ -1587,6 +1574,19 @@
           "expected_return_date": null,
           "avg_fantasy_points": 9.09,
           "games_played": 22.0,
+          "avg_basis": "espn_season_total_applied_average_at_capture",
+          "acquisition_status": "ADD"
+        },
+        {
+          "espn_player_id": 4593125,
+          "player_name": "Santi Aldama",
+          "pro_team": "DAL",
+          "lineup_slot": "UT",
+          "injury_status": "ACTIVE",
+          "injured": false,
+          "expected_return_date": null,
+          "avg_fantasy_points": 8.89,
+          "games_played": 18.0,
           "avg_basis": "espn_season_total_applied_average_at_capture",
           "acquisition_status": "ADD"
         }
