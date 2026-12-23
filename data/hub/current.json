@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "season_id": "2026-27",
-  "snapshot_id": "20261223T190726Z",
-  "generated_at": "2026-12-23T19:07:26Z",
-  "source_updated_at": "2026-12-23T19:07:24Z",
+  "snapshot_id": "20261223T191938Z",
+  "generated_at": "2026-12-23T19:19:38Z",
+  "source_updated_at": "2026-12-23T19:19:36Z",
   "matchup_period_id": 10,
   "period_start": "2026-12-21",
   "period_end": "2026-12-27",
@@ -29,7 +29,7 @@
     "season_id": "2026-27",
     "period_id": 9,
     "status": "final",
-    "generated_at": "2026-12-23T10:56:47Z",
+    "generated_at": "2026-12-23T19:19:33Z",
     "url": "seasons/2026-27/recaps/period-09.html",
     "summary": "Week 9 \u00b7 Dec 14\u201320 (Final) | 2026-12-14 to 2026-12-20 America/New_York | Team of the period: El Mostroso with 941 pts | MVP: Cooper Flagg (El Mostroso) with 169 pts | Closest: Barrio Cerrillos \ud83c\udfc6 (875) def. Minneapolis Lakers \ud83c\udfc6 (854) \u2014 margin 21 pts",
     "awards": {
