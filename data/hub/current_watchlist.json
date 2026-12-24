@@ -1,6 +1,6 @@
 {
   "label": "Current ESPN watchlist. Averages and injury attributes were observed at the capture time. This is not a schedule-based waiver ranking.",
-  "observed_at": "2026-12-24T10:57:01Z",
+  "observed_at": "2026-12-24T18:55:38Z",
   "historical_reconstruction": false,
   "avg_basis": "espn_season_total_applied_average_at_capture",
   "avg_basis_note": "avg_fantasy_points is ESPN appliedAverage on the season-total split (stat id prefix 00), rounded to 2 decimals by the installed client, at observed_at. On the payloads checked for this client, appliedAverage equals appliedTotal divided by GP on that same split. GP is games that player has played, not team games and not fantasy matchup periods. games_played is that GP when the split includes it. The value is not points scored in the current matchup period.",
@@ -200,19 +200,6 @@
       "ownership_percent": null
     },
     {
-      "espn_player_id": 4066757,
-      "player_name": "Sam Merrill",
-      "pro_team": "CLE",
-      "avg_fantasy_points": 10.6,
-      "games_played": 25.0,
-      "avg_basis": "espn_season_total_applied_average_at_capture",
-      "injury_status": "ACTIVE",
-      "injured": false,
-      "acquisition_status": "free_agent",
-      "ownership_status": "unavailable",
-      "ownership_percent": null
-    },
-    {
       "espn_player_id": 2530530,
       "player_name": "T.J. McConnell",
       "pro_team": "IND",
@@ -231,6 +218,19 @@
       "pro_team": "MEM",
       "avg_fantasy_points": 10.53,
       "games_played": 32.0,
+      "avg_basis": "espn_season_total_applied_average_at_capture",
+      "injury_status": "ACTIVE",
+      "injured": false,
+      "acquisition_status": "free_agent",
+      "ownership_status": "unavailable",
+      "ownership_percent": null
+    },
+    {
+      "espn_player_id": 4592691,
+      "player_name": "Jake LaRavia",
+      "pro_team": "LAL",
+      "avg_fantasy_points": 10.48,
+      "games_played": 29.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
       "injured": false,
@@ -590,6 +590,19 @@
       "ownership_percent": null
     },
     {
+      "espn_player_id": 2528210,
+      "player_name": "Tim Hardaway Jr.",
+      "pro_team": "MIA",
+      "avg_fantasy_points": 3.06,
+      "games_played": 16.0,
+      "avg_basis": "espn_season_total_applied_average_at_capture",
+      "injury_status": "ACTIVE",
+      "injured": false,
+      "acquisition_status": "free_agent",
+      "ownership_status": "unavailable",
+      "ownership_percent": null
+    },
+    {
       "espn_player_id": 4683774,
       "player_name": "Bronny James",
       "pro_team": "LAL",
@@ -611,19 +624,6 @@
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
       "injured": false,
-      "acquisition_status": "free_agent",
-      "ownership_status": "unavailable",
-      "ownership_percent": null
-    },
-    {
-      "espn_player_id": 3934673,
-      "player_name": "Donte DiVincenzo",
-      "pro_team": "MIN",
-      "avg_fantasy_points": 0.0,
-      "games_played": null,
-      "avg_basis": "espn_season_total_applied_average_at_capture",
-      "injury_status": "OUT",
-      "injured": true,
       "acquisition_status": "free_agent",
       "ownership_status": "unavailable",
       "ownership_percent": null
