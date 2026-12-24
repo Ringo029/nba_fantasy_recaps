@@ -23,8 +23,8 @@
       "ties": 0,
       "rank": 2,
       "playoff_seed": 2,
-      "power_rank": 3,
-      "power_movement": "Down 1"
+      "power_rank": 4,
+      "power_movement": "Down 2"
     },
     {
       "team_id": 26,
@@ -45,8 +45,8 @@
       "ties": 0,
       "rank": 2,
       "playoff_seed": 4,
-      "power_rank": 6,
-      "power_movement": "Down 3"
+      "power_rank": 5,
+      "power_movement": "Down 2"
     },
     {
       "team_id": 22,
@@ -56,8 +56,8 @@
       "ties": 0,
       "rank": 2,
       "playoff_seed": 5,
-      "power_rank": 5,
-      "power_movement": "Unchanged"
+      "power_rank": 6,
+      "power_movement": "Down 1"
     },
     {
       "team_id": 6,
@@ -111,8 +111,8 @@
       "ties": 0,
       "rank": 10,
       "playoff_seed": 10,
-      "power_rank": 11,
-      "power_movement": "Up 2"
+      "power_rank": 10,
+      "power_movement": "Up 3"
     },
     {
       "team_id": 4,
@@ -133,8 +133,8 @@
       "ties": 0,
       "rank": 10,
       "playoff_seed": 12,
-      "power_rank": 4,
-      "power_movement": "Up 7"
+      "power_rank": 3,
+      "power_movement": "Up 8"
     },
     {
       "team_id": 24,
@@ -144,8 +144,8 @@
       "ties": 0,
       "rank": 10,
       "playoff_seed": 13,
-      "power_rank": 10,
-      "power_movement": "Down 1"
+      "power_rank": 11,
+      "power_movement": "Down 2"
     },
     {
       "team_id": 3,

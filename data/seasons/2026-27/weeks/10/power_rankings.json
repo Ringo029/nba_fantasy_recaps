@@ -17,28 +17,28 @@
       "power_movement": "Up 2"
     },
     {
-      "team_id": 9,
-      "team_name": "La Guillotina Saiyans \u26a1\ufe0f",
-      "power_rank": 3,
-      "power_movement": "Down 1"
-    },
-    {
       "team_id": 25,
       "team_name": "Ringo's Cool Team",
-      "power_rank": 4,
-      "power_movement": "Up 7"
+      "power_rank": 3,
+      "power_movement": "Up 8"
     },
     {
-      "team_id": 22,
-      "team_name": "DX\u270c\ud83c\udffetwo words SUC-K IT!!",
-      "power_rank": 5,
-      "power_movement": "Unchanged"
+      "team_id": 9,
+      "team_name": "La Guillotina Saiyans \u26a1\ufe0f",
+      "power_rank": 4,
+      "power_movement": "Down 2"
     },
     {
       "team_id": 23,
       "team_name": "Los Suns de PFKNR",
+      "power_rank": 5,
+      "power_movement": "Down 2"
+    },
+    {
+      "team_id": 22,
+      "team_name": "DX\u270c\ud83c\udffetwo words SUC-K IT!!",
       "power_rank": 6,
-      "power_movement": "Down 3"
+      "power_movement": "Down 1"
     },
     {
       "team_id": 6,
@@ -59,16 +59,16 @@
       "power_movement": "Down 3"
     },
     {
-      "team_id": 24,
-      "team_name": "Bench warming brick layers unit",
-      "power_rank": 10,
-      "power_movement": "Down 1"
-    },
-    {
       "team_id": 20,
       "team_name": "BBQ CHICKEN MADNESS",
+      "power_rank": 10,
+      "power_movement": "Up 3"
+    },
+    {
+      "team_id": 24,
+      "team_name": "Bench warming brick layers unit",
       "power_rank": 11,
-      "power_movement": "Up 2"
+      "power_movement": "Down 2"
     },
     {
       "team_id": 4,
