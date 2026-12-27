@@ -27,9 +27,9 @@
     "storylines": [
       "Ringo's Cool Team (667) def. Bench warming brick layers unit (457) \u2014 margin 210 pts.",
       "Morrisville Fundamental (672) def. Las Villas ENDGAME (475) \u2014 margin 197 pts.",
-      "El Mostroso (596) def. DX\u270c\ud83c\udffetwo words SUC-K IT!! (462) \u2014 margin 134 pts.",
+      "El Mostroso (597) def. DX\u270c\ud83c\udffetwo words SUC-K IT!! (462) \u2014 margin 135 pts.",
       "Barrio Cerrillos \ud83c\udfc6 (537) def. La Guillotina Saiyans \u26a1\ufe0f (457) \u2014 margin 80 pts.",
-      "Los Suns de PFKNR (522) def. El TumbaCuello \ud83c\udfc6\ud83c\udfc6 (461) \u2014 margin 61 pts.",
+      "Los Suns de PFKNR (521) def. El TumbaCuello \ud83c\udfc6\ud83c\udfc6 (461) \u2014 margin 60 pts.",
       "Morovis  El Frio \ud83c\udfc6 (444) def. La Escuelita (388) \u2014 margin 56 pts.",
       "Minneapolis Lakers \ud83c\udfc6 (498) def. BBQ CHICKEN MADNESS (482) \u2014 margin 16 pts.",
       "Highest team score: Morrisville Fundamental with 672 pts.",
@@ -58,11 +58,11 @@
       {
         "team_id": 17,
         "team_name": "El Mostroso",
-        "points": 596.0,
+        "points": 597.0,
         "opponent_points": 462.0,
         "opponent_name": "DX\u270c\ud83c\udffetwo words SUC-K IT!!",
         "result": "W",
-        "margin": 134.0
+        "margin": 135.0
       },
       {
         "team_id": 5,
@@ -76,11 +76,11 @@
       {
         "team_id": 23,
         "team_name": "Los Suns de PFKNR",
-        "points": 522.0,
+        "points": 521.0,
         "opponent_points": 461.0,
         "opponent_name": "El TumbaCuello \ud83c\udfc6\ud83c\udfc6",
         "result": "W",
-        "margin": 61.0
+        "margin": 60.0
       },
       {
         "team_id": 4,
@@ -113,19 +113,19 @@
         "team_id": 22,
         "team_name": "DX\u270c\ud83c\udffetwo words SUC-K IT!!",
         "points": 462.0,
-        "opponent_points": 596.0,
+        "opponent_points": 597.0,
         "opponent_name": "El Mostroso",
         "result": "L",
-        "margin": 134.0
+        "margin": 135.0
       },
       {
         "team_id": 16,
         "team_name": "El TumbaCuello \ud83c\udfc6\ud83c\udfc6",
         "points": 461.0,
-        "opponent_points": 522.0,
+        "opponent_points": 521.0,
         "opponent_name": "Los Suns de PFKNR",
         "result": "L",
-        "margin": 61.0
+        "margin": 60.0
       },
       {
         "team_id": 24,
