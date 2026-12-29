@@ -9,7 +9,7 @@
     "closest_matchup": "Minneapolis Lakers \ud83c\udfc6 (643) def. BBQ CHICKEN MADNESS (608) \u2014 margin 35 pts",
     "highest_scoring_loss": "Las Villas ENDGAME with 702 pts",
     "lowest_scoring_win": "Morovis  El Frio \ud83c\udfc6 with 588 pts",
-    "weekly_average_line": "League average: 654.1 pts",
+    "weekly_average_line": "League average: 654 pts",
     "highest_scoring_loss_teams": [
       {
         "team_id": 6,
@@ -26,7 +26,7 @@
     ],
     "storylines": [
       "Ringo's Cool Team (803) def. Bench warming brick layers unit (569) \u2014 margin 234 pts.",
-      "El Mostroso (733) def. DX\u270c\ud83c\udffetwo words SUC-K IT!! (595) \u2014 margin 138 pts.",
+      "El Mostroso (733) def. DX\u270c\ud83c\udffetwo words SUC-K IT!! (594) \u2014 margin 139 pts.",
       "Morovis  El Frio \ud83c\udfc6 (588) def. La Escuelita (456) \u2014 margin 132 pts.",
       "Barrio Cerrillos \ud83c\udfc6 (751) def. La Guillotina Saiyans \u26a1\ufe0f (624) \u2014 margin 127 pts.",
       "Morrisville Fundamental (819) def. Las Villas ENDGAME (702) \u2014 margin 117 pts.",
@@ -68,10 +68,10 @@
         "team_id": 17,
         "team_name": "El Mostroso",
         "points": 733.0,
-        "opponent_points": 595.0,
+        "opponent_points": 594.0,
         "opponent_name": "DX\u270c\ud83c\udffetwo words SUC-K IT!!",
         "result": "W",
-        "margin": 138.0
+        "margin": 139.0
       },
       {
         "team_id": 6,
@@ -130,11 +130,11 @@
       {
         "team_id": 22,
         "team_name": "DX\u270c\ud83c\udffetwo words SUC-K IT!!",
-        "points": 595.0,
+        "points": 594.0,
         "opponent_points": 733.0,
         "opponent_name": "El Mostroso",
         "result": "L",
-        "margin": 138.0
+        "margin": 139.0
       },
       {
         "team_id": 3,

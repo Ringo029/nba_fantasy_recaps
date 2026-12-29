@@ -14,12 +14,12 @@ Dates: 2026-12-21 to 2026-12-27 (America/New_York).
 
 - Highest-scoring loss: Las Villas ENDGAME with 702 pts
 - Lowest-scoring win: Morovis  El Frio 🏆 with 588 pts
-- League average: 654.1 pts
+- League average: 654 pts
 
 ## Results
 
 - Ringo's Cool Team (803) def. Bench warming brick layers unit (569) — margin 234 pts.
-- El Mostroso (733) def. DX✌🏾two words SUC-K IT!! (595) — margin 138 pts.
+- El Mostroso (733) def. DX✌🏾two words SUC-K IT!! (594) — margin 139 pts.
 - Morovis  El Frio 🏆 (588) def. La Escuelita (456) — margin 132 pts.
 - Barrio Cerrillos 🏆 (751) def. La Guillotina Saiyans ⚡️ (624) — margin 127 pts.
 - Morrisville Fundamental (819) def. Las Villas ENDGAME (702) — margin 117 pts.
@@ -34,14 +34,14 @@ Dates: 2026-12-21 to 2026-12-27 (America/New_York).
 - Morrisville Fundamental: 819.0 (W) vs Las Villas ENDGAME 702.0
 - Ringo's Cool Team: 803.0 (W) vs Bench warming brick layers unit 569.0
 - Barrio Cerrillos 🏆: 751.0 (W) vs La Guillotina Saiyans ⚡️ 624.0
-- El Mostroso: 733.0 (W) vs DX✌🏾two words SUC-K IT!! 595.0
+- El Mostroso: 733.0 (W) vs DX✌🏾two words SUC-K IT!! 594.0
 - Las Villas ENDGAME: 702.0 (L) vs Morrisville Fundamental 819.0
 - Los Suns de PFKNR: 659.0 (W) vs El TumbaCuello 🏆🏆 607.0
 - Minneapolis Lakers 🏆: 643.0 (W) vs BBQ CHICKEN MADNESS 608.0
 - La Guillotina Saiyans ⚡️: 624.0 (L) vs Barrio Cerrillos 🏆 751.0
 - BBQ CHICKEN MADNESS: 608.0 (L) vs Minneapolis Lakers 🏆 643.0
 - El TumbaCuello 🏆🏆: 607.0 (L) vs Los Suns de PFKNR 659.0
-- DX✌🏾two words SUC-K IT!!: 595.0 (L) vs El Mostroso 733.0
+- DX✌🏾two words SUC-K IT!!: 594.0 (L) vs El Mostroso 733.0
 - Morovis  El Frio 🏆: 588.0 (W) vs La Escuelita 456.0
 - Bench warming brick layers unit: 569.0 (L) vs Ringo's Cool Team 803.0
 - La Escuelita: 456.0 (L) vs Morovis  El Frio 🏆 588.0
@@ -62,7 +62,7 @@ Dates: 2026-12-21 to 2026-12-27 (America/New_York).
 - El TumbaCuello 🏆🏆 607.0 , Los Suns de PFKNR 659.0
 - Morrisville Fundamental 819.0 , Las Villas ENDGAME 702.0
 - Morovis  El Frio 🏆 588.0 , La Escuelita 456.0
-- El Mostroso 733.0 , DX✌🏾two words SUC-K IT!! 595.0
+- El Mostroso 733.0 , DX✌🏾two words SUC-K IT!! 594.0
 
 ## Power rankings
 
