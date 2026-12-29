@@ -1,6 +1,6 @@
 {
   "label": "Current ESPN watchlist. Averages and injury attributes were observed at the capture time. This is not a schedule-based waiver ranking.",
-  "observed_at": "2026-12-28T23:00:26Z",
+  "observed_at": "2026-12-29T07:22:29Z",
   "historical_reconstruction": false,
   "avg_basis": "espn_season_total_applied_average_at_capture",
   "avg_basis_note": "avg_fantasy_points is ESPN appliedAverage on the season-total split (stat id prefix 00), rounded to 2 decimals by the installed client, at observed_at. On the payloads checked for this client, appliedAverage equals appliedTotal divided by GP on that same split. GP is games that player has played, not team games and not fantasy matchup periods. games_played is that GP when the split includes it. The value is not points scored in the current matchup period.",
@@ -70,6 +70,19 @@
       "ownership_percent": null
     },
     {
+      "espn_player_id": 4278585,
+      "player_name": "Collin Gillespie",
+      "pro_team": "PHO",
+      "avg_fantasy_points": 12.22,
+      "games_played": 27.0,
+      "avg_basis": "espn_season_total_applied_average_at_capture",
+      "injury_status": "ACTIVE",
+      "injured": false,
+      "acquisition_status": "free_agent",
+      "ownership_status": "unavailable",
+      "ownership_percent": null
+    },
+    {
       "espn_player_id": 4066436,
       "player_name": "De'Anthony Melton",
       "pro_team": "GSW",
@@ -78,19 +91,6 @@
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "OUT",
       "injured": true,
-      "acquisition_status": "free_agent",
-      "ownership_status": "unavailable",
-      "ownership_percent": null
-    },
-    {
-      "espn_player_id": 2991350,
-      "player_name": "Alex Caruso",
-      "pro_team": "OKC",
-      "avg_fantasy_points": 11.81,
-      "games_played": 21.0,
-      "avg_basis": "espn_season_total_applied_average_at_capture",
-      "injury_status": "DAY_TO_DAY",
-      "injured": false,
       "acquisition_status": "free_agent",
       "ownership_status": "unavailable",
       "ownership_percent": null
@@ -174,19 +174,6 @@
       "ownership_percent": null
     },
     {
-      "espn_player_id": 3138160,
-      "player_name": "Caleb Martin",
-      "pro_team": "DAL",
-      "avg_fantasy_points": 11.39,
-      "games_played": 23.0,
-      "avg_basis": "espn_season_total_applied_average_at_capture",
-      "injury_status": "ACTIVE",
-      "injured": false,
-      "acquisition_status": "free_agent",
-      "ownership_status": "unavailable",
-      "ownership_percent": null
-    },
-    {
       "espn_player_id": 5107173,
       "player_name": "Danny Wolf",
       "pro_team": "BKN",
@@ -213,6 +200,19 @@
       "ownership_percent": null
     },
     {
+      "espn_player_id": 4278402,
+      "player_name": "Jordan Goodwin",
+      "pro_team": "PHO",
+      "avg_fantasy_points": 11.18,
+      "games_played": 28.0,
+      "avg_basis": "espn_season_total_applied_average_at_capture",
+      "injury_status": "ACTIVE",
+      "injured": false,
+      "acquisition_status": "free_agent",
+      "ownership_status": "unavailable",
+      "ownership_percent": null
+    },
+    {
       "espn_player_id": 3914044,
       "player_name": "Landry Shamet",
       "pro_team": "NYK",
@@ -231,19 +231,6 @@
       "pro_team": "IND",
       "avg_fantasy_points": 10.56,
       "games_played": 18.0,
-      "avg_basis": "espn_season_total_applied_average_at_capture",
-      "injury_status": "ACTIVE",
-      "injured": false,
-      "acquisition_status": "free_agent",
-      "ownership_status": "unavailable",
-      "ownership_percent": null
-    },
-    {
-      "espn_player_id": 4684272,
-      "player_name": "Ja'Kobe Walter",
-      "pro_team": "TOR",
-      "avg_fantasy_points": 10.52,
-      "games_played": 31.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
       "injured": false,
@@ -278,6 +265,32 @@
       "ownership_percent": null
     },
     {
+      "espn_player_id": 4684272,
+      "player_name": "Ja'Kobe Walter",
+      "pro_team": "TOR",
+      "avg_fantasy_points": 10.31,
+      "games_played": 32.0,
+      "avg_basis": "espn_season_total_applied_average_at_capture",
+      "injury_status": "ACTIVE",
+      "injured": false,
+      "acquisition_status": "free_agent",
+      "ownership_status": "unavailable",
+      "ownership_percent": null
+    },
+    {
+      "espn_player_id": 4065778,
+      "player_name": "Max Strus",
+      "pro_team": "LAC",
+      "avg_fantasy_points": 10.24,
+      "games_played": 25.0,
+      "avg_basis": "espn_season_total_applied_average_at_capture",
+      "injury_status": "ACTIVE",
+      "injured": false,
+      "acquisition_status": "free_agent",
+      "ownership_status": "unavailable",
+      "ownership_percent": null
+    },
+    {
       "espn_player_id": 4278594,
       "player_name": "Naji Marshall",
       "pro_team": "DAL",
@@ -299,19 +312,6 @@
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "OUT",
       "injured": true,
-      "acquisition_status": "free_agent",
-      "ownership_status": "unavailable",
-      "ownership_percent": null
-    },
-    {
-      "espn_player_id": 5041951,
-      "player_name": "Meleek Thomas",
-      "pro_team": "CLE",
-      "avg_fantasy_points": 10.07,
-      "games_played": 27.0,
-      "avg_basis": "espn_season_total_applied_average_at_capture",
-      "injury_status": "ACTIVE",
-      "injured": false,
       "acquisition_status": "free_agent",
       "ownership_status": "unavailable",
       "ownership_percent": null
@@ -356,6 +356,19 @@
       "ownership_percent": null
     },
     {
+      "espn_player_id": 5041951,
+      "player_name": "Meleek Thomas",
+      "pro_team": "CLE",
+      "avg_fantasy_points": 9.79,
+      "games_played": 28.0,
+      "avg_basis": "espn_season_total_applied_average_at_capture",
+      "injury_status": "ACTIVE",
+      "injured": false,
+      "acquisition_status": "free_agent",
+      "ownership_status": "unavailable",
+      "ownership_percent": null
+    },
+    {
       "espn_player_id": 4278580,
       "player_name": "Sandro Mamukelashvili",
       "pro_team": "LAL",
@@ -374,19 +387,6 @@
       "pro_team": "BKN",
       "avg_fantasy_points": 9.29,
       "games_played": 28.0,
-      "avg_basis": "espn_season_total_applied_average_at_capture",
-      "injury_status": "ACTIVE",
-      "injured": false,
-      "acquisition_status": "free_agent",
-      "ownership_status": "unavailable",
-      "ownership_percent": null
-    },
-    {
-      "espn_player_id": 5241364,
-      "player_name": "Bennett Stirtz",
-      "pro_team": "OKC",
-      "avg_fantasy_points": 9.25,
-      "games_played": 32.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
       "injured": false,
@@ -593,8 +593,8 @@
       "espn_player_id": 4683634,
       "player_name": "Bennedict Mathurin",
       "pro_team": "NOP",
-      "avg_fantasy_points": 3.92,
-      "games_played": 13.0,
+      "avg_fantasy_points": 4.07,
+      "games_played": 14.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
       "injured": false,
