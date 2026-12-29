@@ -1,6 +1,6 @@
 {
   "label": "Current ESPN watchlist. Averages and injury attributes were observed at the capture time. This is not a schedule-based waiver ranking.",
-  "observed_at": "2026-12-29T23:45:49Z",
+  "observed_at": "2026-12-29T23:56:29Z",
   "historical_reconstruction": false,
   "avg_basis": "espn_season_total_applied_average_at_capture",
   "avg_basis_note": "avg_fantasy_points is ESPN appliedAverage on the season-total split (stat id prefix 00), rounded to 2 decimals by the installed client, at observed_at. On the payloads checked for this client, appliedAverage equals appliedTotal divided by GP on that same split. GP is games that player has played, not team games and not fantasy matchup periods. games_played is that GP when the split includes it. The value is not points scored in the current matchup period.",
@@ -78,6 +78,19 @@
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
       "injured": false,
+      "acquisition_status": "free_agent",
+      "ownership_status": "unavailable",
+      "ownership_percent": null
+    },
+    {
+      "espn_player_id": 4397183,
+      "player_name": "Aaron Wiggins",
+      "pro_team": "ATL",
+      "avg_fantasy_points": 11.85,
+      "games_played": 26.0,
+      "avg_basis": "espn_season_total_applied_average_at_capture",
+      "injury_status": "OUT",
+      "injured": true,
       "acquisition_status": "free_agent",
       "ownership_status": "unavailable",
       "ownership_percent": null
@@ -529,19 +542,6 @@
       "player_name": "Scoot Henderson",
       "pro_team": "POR",
       "avg_fantasy_points": 8.19,
-      "games_played": 32.0,
-      "avg_basis": "espn_season_total_applied_average_at_capture",
-      "injury_status": "ACTIVE",
-      "injured": false,
-      "acquisition_status": "free_agent",
-      "ownership_status": "unavailable",
-      "ownership_percent": null
-    },
-    {
-      "espn_player_id": 4351851,
-      "player_name": "Anfernee Simons",
-      "pro_team": "PHL",
-      "avg_fantasy_points": 7.59,
       "games_played": 32.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
