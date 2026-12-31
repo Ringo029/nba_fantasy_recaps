@@ -11,16 +11,16 @@
       "power_movement": "Unchanged"
     },
     {
-      "team_id": 23,
-      "team_name": "Los Suns de PFKNR",
-      "power_rank": 2,
-      "power_movement": "Up 1"
-    },
-    {
       "team_id": 9,
       "team_name": "La Guillotina Saiyans \u26a1\ufe0f",
+      "power_rank": 2,
+      "power_movement": "Up 5"
+    },
+    {
+      "team_id": 23,
+      "team_name": "Los Suns de PFKNR",
       "power_rank": 3,
-      "power_movement": "Up 4"
+      "power_movement": "Unchanged"
     },
     {
       "team_id": 5,

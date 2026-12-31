@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "label": "Current roster observation at observed_at. These rows are not a historical lineup, a past transaction, or a next-week projection.",
-  "observed_at": "2026-12-31T23:42:55Z",
+  "observed_at": "2026-12-31T23:54:43Z",
   "season_id": "2026-27",
   "matchup_period_id": 11,
   "historical_reconstruction": false,
@@ -48,7 +48,7 @@
           "injury_status": "ACTIVE",
           "injured": false,
           "expected_return_date": null,
-          "avg_fantasy_points": 16.64,
+          "avg_fantasy_points": 16.56,
           "games_played": 25.0,
           "avg_basis": "espn_season_total_applied_average_at_capture",
           "acquisition_status": "DRAFT"
@@ -175,7 +175,7 @@
           "player_name": "Jalen Brunson",
           "pro_team": "NYK",
           "lineup_slot": "PG",
-          "injury_status": "DAY_TO_DAY",
+          "injury_status": "ACTIVE",
           "injured": false,
           "expected_return_date": null,
           "avg_fantasy_points": 19.97,
@@ -314,7 +314,7 @@
           "injury_status": "ACTIVE",
           "injured": false,
           "expected_return_date": null,
-          "avg_fantasy_points": 12.55,
+          "avg_fantasy_points": 12.52,
           "games_played": 29.0,
           "avg_basis": "espn_season_total_applied_average_at_capture",
           "acquisition_status": "DRAFT"
@@ -366,7 +366,7 @@
           "injury_status": "ACTIVE",
           "injured": false,
           "expected_return_date": null,
-          "avg_fantasy_points": 12.14,
+          "avg_fantasy_points": 12.24,
           "games_played": 29.0,
           "avg_basis": "espn_season_total_applied_average_at_capture",
           "acquisition_status": "ADD"
@@ -917,7 +917,7 @@
           "injury_status": "ACTIVE",
           "injured": false,
           "expected_return_date": null,
-          "avg_fantasy_points": 16.84,
+          "avg_fantasy_points": 17.04,
           "games_played": 25.0,
           "avg_basis": "espn_season_total_applied_average_at_capture",
           "acquisition_status": "DRAFT"
@@ -943,7 +943,7 @@
           "injury_status": "ACTIVE",
           "injured": false,
           "expected_return_date": null,
-          "avg_fantasy_points": 11.38,
+          "avg_fantasy_points": 11.66,
           "games_played": 29.0,
           "avg_basis": "espn_season_total_applied_average_at_capture",
           "acquisition_status": "ADD"
@@ -1118,7 +1118,7 @@
           "injury_status": "ACTIVE",
           "injured": false,
           "expected_return_date": null,
-          "avg_fantasy_points": 17.33,
+          "avg_fantasy_points": 17.36,
           "games_played": 33.0,
           "avg_basis": "espn_season_total_applied_average_at_capture",
           "acquisition_status": "DRAFT"
@@ -1455,7 +1455,7 @@
           "injury_status": "ACTIVE",
           "injured": false,
           "expected_return_date": null,
-          "avg_fantasy_points": 17.74,
+          "avg_fantasy_points": 17.71,
           "games_played": 35.0,
           "avg_basis": "espn_season_total_applied_average_at_capture",
           "acquisition_status": "DRAFT"
@@ -2434,7 +2434,7 @@
           "injury_status": "ACTIVE",
           "injured": false,
           "expected_return_date": null,
-          "avg_fantasy_points": 23.81,
+          "avg_fantasy_points": 23.9,
           "games_played": 31.0,
           "avg_basis": "espn_season_total_applied_average_at_capture",
           "acquisition_status": "DRAFT"
