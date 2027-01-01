@@ -1,6 +1,6 @@
 {
   "label": "Current ESPN watchlist. Averages and injury attributes were observed at the capture time. This is not a schedule-based waiver ranking.",
-  "observed_at": "2027-01-01T07:40:19Z",
+  "observed_at": "2027-01-01T17:35:09Z",
   "historical_reconstruction": false,
   "avg_basis": "espn_season_total_applied_average_at_capture",
   "avg_basis_note": "avg_fantasy_points is ESPN appliedAverage on the season-total split (stat id prefix 00), rounded to 2 decimals by the installed client, at observed_at. On the payloads checked for this client, appliedAverage equals appliedTotal divided by GP on that same split. GP is games that player has played, not team games and not fantasy matchup periods. games_played is that GP when the split includes it. The value is not points scored in the current matchup period.",
@@ -57,19 +57,6 @@
       "ownership_percent": null
     },
     {
-      "espn_player_id": 4277919,
-      "player_name": "Mo Bamba",
-      "pro_team": "UTA",
-      "avg_fantasy_points": 11.95,
-      "games_played": 21.0,
-      "avg_basis": "espn_season_total_applied_average_at_capture",
-      "injury_status": "ACTIVE",
-      "injured": false,
-      "acquisition_status": "free_agent",
-      "ownership_status": "unavailable",
-      "ownership_percent": null
-    },
-    {
       "espn_player_id": 4397183,
       "player_name": "Aaron Wiggins",
       "pro_team": "ATL",
@@ -114,6 +101,19 @@
       "pro_team": "MEM",
       "avg_fantasy_points": 11.62,
       "games_played": 29.0,
+      "avg_basis": "espn_season_total_applied_average_at_capture",
+      "injury_status": "ACTIVE",
+      "injured": false,
+      "acquisition_status": "free_agent",
+      "ownership_status": "unavailable",
+      "ownership_percent": null
+    },
+    {
+      "espn_player_id": 2990984,
+      "player_name": "Buddy Hield",
+      "pro_team": "CHI",
+      "avg_fantasy_points": 11.55,
+      "games_played": 31.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
       "injured": false,
@@ -239,19 +239,6 @@
       "ownership_percent": null
     },
     {
-      "espn_player_id": 4278594,
-      "player_name": "Naji Marshall",
-      "pro_team": "DAL",
-      "avg_fantasy_points": 10.56,
-      "games_played": 27.0,
-      "avg_basis": "espn_season_total_applied_average_at_capture",
-      "injury_status": "ACTIVE",
-      "injured": false,
-      "acquisition_status": "free_agent",
-      "ownership_status": "unavailable",
-      "ownership_percent": null
-    },
-    {
       "espn_player_id": 2530530,
       "player_name": "T.J. McConnell",
       "pro_team": "IND",
@@ -361,19 +348,6 @@
       "pro_team": "LAL",
       "avg_fantasy_points": 9.35,
       "games_played": 34.0,
-      "avg_basis": "espn_season_total_applied_average_at_capture",
-      "injury_status": "ACTIVE",
-      "injured": false,
-      "acquisition_status": "free_agent",
-      "ownership_status": "unavailable",
-      "ownership_percent": null
-    },
-    {
-      "espn_player_id": 4711272,
-      "player_name": "Reed Sheppard",
-      "pro_team": "HOU",
-      "avg_fantasy_points": 9.3,
-      "games_played": 30.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
       "injured": false,
@@ -512,6 +486,19 @@
       "ownership_percent": null
     },
     {
+      "espn_player_id": 4683766,
+      "player_name": "Isaiah Collier",
+      "pro_team": "UTA",
+      "avg_fantasy_points": 7.96,
+      "games_played": 23.0,
+      "avg_basis": "espn_season_total_applied_average_at_capture",
+      "injury_status": "ACTIVE",
+      "injured": false,
+      "acquisition_status": "free_agent",
+      "ownership_status": "unavailable",
+      "ownership_percent": null
+    },
+    {
       "espn_player_id": 4683678,
       "player_name": "Scoot Henderson",
       "pro_team": "POR",
@@ -597,6 +584,19 @@
       "games_played": 21.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
+      "injured": false,
+      "acquisition_status": "free_agent",
+      "ownership_status": "unavailable",
+      "ownership_percent": null
+    },
+    {
+      "espn_player_id": 2528210,
+      "player_name": "Tim Hardaway Jr.",
+      "pro_team": "MIA",
+      "avg_fantasy_points": 3.28,
+      "games_played": 18.0,
+      "avg_basis": "espn_season_total_applied_average_at_capture",
+      "injury_status": "DAY_TO_DAY",
       "injured": false,
       "acquisition_status": "free_agent",
       "ownership_status": "unavailable",
