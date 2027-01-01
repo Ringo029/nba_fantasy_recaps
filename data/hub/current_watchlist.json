@@ -1,6 +1,6 @@
 {
   "label": "Current ESPN watchlist. Averages and injury attributes were observed at the capture time. This is not a schedule-based waiver ranking.",
-  "observed_at": "2027-01-01T17:44:45Z",
+  "observed_at": "2027-01-01T23:50:22Z",
   "historical_reconstruction": false,
   "avg_basis": "espn_season_total_applied_average_at_capture",
   "avg_basis_note": "avg_fantasy_points is ESPN appliedAverage on the season-total split (stat id prefix 00), rounded to 2 decimals by the installed client, at observed_at. On the payloads checked for this client, appliedAverage equals appliedTotal divided by GP on that same split. GP is games that player has played, not team games and not fantasy matchup periods. games_played is that GP when the split includes it. The value is not points scored in the current matchup period.",
@@ -437,8 +437,8 @@
       "espn_player_id": 5104155,
       "player_name": "Bilal Coulibaly",
       "pro_team": "WAS",
-      "avg_fantasy_points": 8.55,
-      "games_played": 33.0,
+      "avg_fantasy_points": 8.56,
+      "games_played": 34.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
       "injured": false,
@@ -538,19 +538,6 @@
       "ownership_percent": null
     },
     {
-      "espn_player_id": 4278129,
-      "player_name": "Deandre Ayton",
-      "pro_team": "WAS",
-      "avg_fantasy_points": 7.38,
-      "games_played": 26.0,
-      "avg_basis": "espn_season_total_applied_average_at_capture",
-      "injury_status": "ACTIVE",
-      "injured": false,
-      "acquisition_status": "free_agent",
-      "ownership_status": "unavailable",
-      "ownership_percent": null
-    },
-    {
       "espn_player_id": 4683692,
       "player_name": "Cason Wallace",
       "pro_team": "OKC",
@@ -564,11 +551,24 @@
       "ownership_percent": null
     },
     {
+      "espn_player_id": 4278129,
+      "player_name": "Deandre Ayton",
+      "pro_team": "WAS",
+      "avg_fantasy_points": 7.33,
+      "games_played": 27.0,
+      "avg_basis": "espn_season_total_applied_average_at_capture",
+      "injury_status": "ACTIVE",
+      "injured": false,
+      "acquisition_status": "free_agent",
+      "ownership_status": "unavailable",
+      "ownership_percent": null
+    },
+    {
       "espn_player_id": 5061568,
       "player_name": "Carter Bryant",
       "pro_team": "SAS",
-      "avg_fantasy_points": 6.54,
-      "games_played": 35.0,
+      "avg_fantasy_points": 6.81,
+      "games_played": 36.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
       "injured": false,
