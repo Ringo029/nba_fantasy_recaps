@@ -1,6 +1,6 @@
 {
   "label": "Current ESPN watchlist. Averages and injury attributes were observed at the capture time. This is not a schedule-based waiver ranking.",
-  "observed_at": "2027-01-01T23:50:22Z",
+  "observed_at": "2027-01-02T00:13:38Z",
   "historical_reconstruction": false,
   "avg_basis": "espn_season_total_applied_average_at_capture",
   "avg_basis_note": "avg_fantasy_points is ESPN appliedAverage on the season-total split (stat id prefix 00), rounded to 2 decimals by the installed client, at observed_at. On the payloads checked for this client, appliedAverage equals appliedTotal divided by GP on that same split. GP is games that player has played, not team games and not fantasy matchup periods. games_played is that GP when the split includes it. The value is not points scored in the current matchup period.",
@@ -52,6 +52,19 @@
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "OUT",
       "injured": true,
+      "acquisition_status": "free_agent",
+      "ownership_status": "unavailable",
+      "ownership_percent": null
+    },
+    {
+      "espn_player_id": 4278585,
+      "player_name": "Collin Gillespie",
+      "pro_team": "PHO",
+      "avg_fantasy_points": 12.14,
+      "games_played": 29.0,
+      "avg_basis": "espn_season_total_applied_average_at_capture",
+      "injury_status": "ACTIVE",
+      "injured": false,
       "acquisition_status": "free_agent",
       "ownership_status": "unavailable",
       "ownership_percent": null
@@ -141,8 +154,8 @@
       "avg_fantasy_points": 11.17,
       "games_played": 24.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
-      "injury_status": "DAY_TO_DAY",
-      "injured": false,
+      "injury_status": "OUT",
+      "injured": true,
       "acquisition_status": "free_agent",
       "ownership_status": "unavailable",
       "ownership_percent": null
@@ -421,11 +434,11 @@
       "ownership_percent": null
     },
     {
-      "espn_player_id": 5175643,
-      "player_name": "Egor Demin",
-      "pro_team": "BKN",
-      "avg_fantasy_points": 8.7,
-      "games_played": 27.0,
+      "espn_player_id": 5104155,
+      "player_name": "Bilal Coulibaly",
+      "pro_team": "WAS",
+      "avg_fantasy_points": 8.71,
+      "games_played": 34.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
       "injured": false,
@@ -434,11 +447,11 @@
       "ownership_percent": null
     },
     {
-      "espn_player_id": 5104155,
-      "player_name": "Bilal Coulibaly",
-      "pro_team": "WAS",
-      "avg_fantasy_points": 8.56,
-      "games_played": 34.0,
+      "espn_player_id": 5175643,
+      "player_name": "Egor Demin",
+      "pro_team": "BKN",
+      "avg_fantasy_points": 8.7,
+      "games_played": 27.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
       "injured": false,
@@ -486,19 +499,6 @@
       "ownership_percent": null
     },
     {
-      "espn_player_id": 4683766,
-      "player_name": "Isaiah Collier",
-      "pro_team": "UTA",
-      "avg_fantasy_points": 7.96,
-      "games_played": 23.0,
-      "avg_basis": "espn_season_total_applied_average_at_capture",
-      "injury_status": "ACTIVE",
-      "injured": false,
-      "acquisition_status": "free_agent",
-      "ownership_status": "unavailable",
-      "ownership_percent": null
-    },
-    {
       "espn_player_id": 4683678,
       "player_name": "Scoot Henderson",
       "pro_team": "POR",
@@ -517,6 +517,19 @@
       "pro_team": "MEM",
       "avg_fantasy_points": 7.5,
       "games_played": 16.0,
+      "avg_basis": "espn_season_total_applied_average_at_capture",
+      "injury_status": "ACTIVE",
+      "injured": false,
+      "acquisition_status": "free_agent",
+      "ownership_status": "unavailable",
+      "ownership_percent": null
+    },
+    {
+      "espn_player_id": 4278129,
+      "player_name": "Deandre Ayton",
+      "pro_team": "WAS",
+      "avg_fantasy_points": 7.44,
+      "games_played": 27.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
       "injured": false,
@@ -551,23 +564,10 @@
       "ownership_percent": null
     },
     {
-      "espn_player_id": 4278129,
-      "player_name": "Deandre Ayton",
-      "pro_team": "WAS",
-      "avg_fantasy_points": 7.33,
-      "games_played": 27.0,
-      "avg_basis": "espn_season_total_applied_average_at_capture",
-      "injury_status": "ACTIVE",
-      "injured": false,
-      "acquisition_status": "free_agent",
-      "ownership_status": "unavailable",
-      "ownership_percent": null
-    },
-    {
       "espn_player_id": 5061568,
       "player_name": "Carter Bryant",
       "pro_team": "SAS",
-      "avg_fantasy_points": 6.81,
+      "avg_fantasy_points": 6.89,
       "games_played": 36.0,
       "avg_basis": "espn_season_total_applied_average_at_capture",
       "injury_status": "ACTIVE",
